@@ -1,0 +1,508 @@
+Hospital,hospital_id
+Aguilar Guzman& Pratt,59
+Allen-Leon,135
+Alvarado-Deleon,153
+And Alvarado Grant May,192
+And Alvarado Nelson Wright,193
+And Armstrong Taylor Burns,215
+And Austin,225
+And Barrett Crawford Williams,249
+And Bradley Castaneda&erson,286
+And Campbell Norris Stewart,352
+And Carter,373
+And Clark Watts Sanchez,402
+And Cobb Farmer Hernandez,406
+And Cohen Jones Barnes,409
+And Davis Maxwell Edwards,476
+And Douglas Johnston Ramsey,520
+And Escobar Hamilton Strickland,538
+And Evans Mcdonald Willis,544
+And Flores Chung Mayo,564
+And Franco Herrera Meza,581
+And Frank Pierce Reeves,583
+And Fuller Morrow Turner,601
+And Garcia Thomas Smith,611
+And Gill King Osborn,632
+And Hernandez Dennis Obrien,747
+And Hernandez Waters Cruz,755
+And Jones Davis Newton,868
+And Jordan Hoffman Turner,883
+And Kramer Miller&erson,912
+And Malone,985
+And Martinez Logan&rade,1007
+And Mcpherson Reyes Davis,1049
+And Mendoza Keith Johnson,1056
+And Molina Hernandez Rhodes,1093
+And Molina Gilmore Sims,1094
+And Morgan Williams Wilson,1110
+And Norris Wilson Shah,1161
+And Olson Edwards Davis,1172
+And Ortiz Fields Coleman,1180
+And Palmer,1198
+And Perkins Collins Davis,1234
+And Reid Keith Blackwell,1287
+And Richards Lewis Hunt,1300
+And Rogers Myers Massey,1347
+And Russell Jackson Willis,1371
+And Salazar Lewis Silva,1377
+And Schmidt Peters Ward,1397
+And Scott,1409
+And Scott Rodriguez Nguyen,1412
+And Mathis,1515
+And Pacheco,1534
+And Turner,1554
+And Wilkerson,1562
+And Wise,1564
+And Sullivan Jackson Moran,1597
+And Thompson Evans Garcia,1619
+And Wells Thomas Kline,1714
+And White Malone Crawford,1724
+And White Harris Moore,1728
+And Williams Phillips Garcia,1743
+And Williams Rodriguez Johnson,1744
+And Wright Johnson Williams,1782
+Anderson,1804
+Archer Thompson Mahoney&,1871
+Bailey Gibbs Curtis&,1951
+Baker&,1980
+Baker-Krause,1993
+Barnes-Luna,2067
+Barnes-Obrien,2068
+Barrett Parker& Wright,2090
+Bass& Hernandez Taylor,2121
+Beck-Haynes,2182
+Bell-Green,2206
+Benson ,2265
+Benson-Johnson,2271
+Benton-Reyes,2278
+Bernard-Williams,2296
+Bishop-Shaw,2324
+Booth-Martinez,2402
+Booth-Smith,2403
+Bowen Larson& Proctor,2408
+Boyd Moore Richardson&,2431
+Boyer& Powell Williams,2447
+Brooks& Whitaker Jones,2527
+Brooks-Morgan,2544
+Brown,2556
+Brown ,2571
+Brown Larson Phillips&,2573
+Brown-Graham,2626
+Brown-Holmes,2631
+Browning-Smith,2639
+Brown-Perkins,2658
+Brown-Spencer,2669
+Bryant-Steele,2700
+Bullock Roberts Hayes&,2724
+Burke& Taylor Watkins,2735
+Burke-Mcgee,2745
+Cabrera Young& Salazar,2818
+Campbell ,2865
+Cantrell& Armstrong Marshall,2905
+Cardenas& Moore Ellis,2913
+Carlson& Wilkinson Jones,2929
+Carter-Miller,3025
+Carter-Ross,3028
+Carter-Watson,3031
+Casey Ayala& Ramos,3042
+Castillo ,3057
+Castro& Johnson Griffith,3067
+Cervantes ,3079
+Chan Brown Murphy&,3094
+Chandler-Mitchell,3102
+Chapman Phelps& Walker,3122
+Chavez,3143
+Chavez ,3145
+Chen ,3165
+Church Ochoa& Johnson,3200
+Clark& King Harris,3211
+Clark& Rice Davis,3212
+Clark ,3220
+Cole ,3320
+Coleman-Aguilar,3343
+Coleman-Kim,3348
+Collins,3365
+Collins ,3366
+Collins-Hughes,3378
+Conner-Stevenson,3418
+Contreras Alexander Glass&,3422
+Cooley-Howell,3468
+Cooper-Diaz,3483
+Cox& Randall Brown,3521
+Cox-Reyes,3541
+Crane Horne& Walker,3554
+Crawford-Pennington,3569
+Cunningham ,3616
+Daniels& Page Hood,3662
+David&,3691
+Davis Campbell& Jackson,3729
+Davis,3737
+Davis Turner Daniel&,3763
+Davis-Young,3816
+Delgado& Mcdonald Berry,3860
+Donaldson-Collins,3918
+Dudley-Silva,3960
+Dunn-Taylor,3999
+Elliott-Sutton,4054
+Ellis Williams& Li,4065
+Evans,4134
+Fernandez-Goodwin,4223
+Finley Long& Juarez,4253
+Fitzgerald-Miller,4298
+Flores,4326
+Foley Gregory& Ramos,4379
+Foster-Moore,4423
+Frazier Elliott White&,4480
+French-Smith,4512
+Friedman-Walker,4518
+Fritz Matthews& Henderson,4520
+Fuller,4547
+Gallegos-Tucker,4576
+Garcia Duncan Peters&,4601
+Garcia Mosley& Baker,4607
+Garcia-Salinas,4667
+Garner-Armstrong,4689
+Garza-Wells,4724
+Gates& Roberson Reynolds,4727
+Gomez Mills Hernandez&,4852
+Gonzalez White& Peterson,4911
+Gonzalez-Brown,4912
+Gordon-Hammond,4964
+Graham ,4975
+Gray Trujillo& Rasmussen,5019
+Griffin-Davis,5102
+Group Brooks,5164
+Group Brown,5165
+Group Bryant,5167
+Group Cole,5180
+Group Garcia,5216
+Group Johnson,5254
+Group Jones,5255
+Group Lopez,5270
+Group Price,5325
+Group Robles,5333
+Group Smith,5354
+Group Strong,5362
+Group Valdez,5370
+Guerra-Clark,5400
+Guzman-Buckley,5438
+Haley-Mitchell,5461
+Hampton-Sanders,5532
+Hansen Shelton& Le,5553
+Hardin Gutierrez Jefferson&,5573
+Hardy Kelley& Gonzalez,5590
+Harrell Miller Marquez&,5615
+Harrington& Owens Preston,5620
+Harrington-Schultz,5624
+Harris ,5637
+Harris& Brown Holder,5647
+Harris Myers& Dunn,5651
+Harrison Coleman Price&,5681
+Hart& Johnson Schmidt,5702
+Hayes-Rodriguez,5762
+Hendricks-Pennington,5803
+Henry-Rodriguez,5824
+Hernandez Carter& Taylor,5848
+Hernandez-Santos,5891
+Hill ,5958
+Hill-Patton,5975
+Hoover Gibson& Jones,6087
+Howard Ray& Charles,6137
+Howard-Alexander,6139
+Hudson-Flores,6190
+Hudson-Kelley,6192
+Hughes-Schmidt,6220
+Humphrey ,6227
+Hunter& Kelly Silva,6241
+Hurst& Davis Sanchez,6265
+Hutchinson-Riley,6270
+ Allen,6283
+&erson,6286
+ Carter,6322
+ Cruz,6341
+ Evans,6361
+ Giles,6373
+ Gonzalez,6376
+ Gordon,6377
+ Hess,6393
+ Jackson,6400
+ Jimenez,6405
+ Mclaughlin,6442
+ Miller,6447
+ Nelson,6459
+ Nguyen,6460
+ Rodriguez,6495
+ Shannon,6510
+ Smith,6517
+ Torres,6531
+ Travis,6532
+ West,6551
+ Williams,6554
+ Wilson,6556
+ Woods,6559
+ Wright,6560
+Jackson ,6587
+Jackson-Bell,6607
+Jackson-Hoffman,6617
+James-Adkins,6670
+Jenkins&erson& Jones,6688
+Jennings Banks& Hart,6707
+Johnson,6770
+Johnson ,6773
+Johnson&,6788
+Johnson-Johnson,6849
+Johnson-Myers,6860
+Johnson-Nelson,6861
+Jones ,6917
+Jones-Arnold,6948
+Jones-Hernandez,6970
+Jones-Lee,6978
+Kelly&,7083
+Kim-Dodson,7165
+Kim-Fisher,7166
+Knight& Nguyen Riggs,7249
+Knight ,7252
+Krueger-Larsen,7275
+Lambert Joseph Davis&,7283
+Lawrence Mccall& Arellano,7349
+Lawson-Curry,7364
+Leach-Williams,7373
+Lee-Holmes,7421
+Lee-Lee,7426
+Leon ,7439
+Lewis Johnson Peterson&,7472
+Lewis Lewis Adams&,7473
+Lewis-Jordan,7500
+Lewis-Taylor,7510
+Lewis-Williams,7511
+Lin-Harris,7528
+Little Moore Ellis&,7532
+Llc Allen,7551
+Llc Cannon,7590
+Llc Cantrell,7591
+Llc Clark,7602
+Llc Flores,7627
+Llc Jarvis,7677
+Llc Lee,7693
+Llc Moore,7719
+Llc Perez,7742
+Llc Rivera,7761
+Llc Smith,7785
+Llc Ward,7808
+Lloyd,7826
+Long-May,7854
+Lopez Parks& Barrett,7880
+Love Smith Rodriguez&,7915
+ Cervantes,7962
+ Foley,7984
+ Golden,7996
+ Gray,7997
+ Rhodes,8063
+ Salas,8075
+ Schultz,8081
+ Wheeler,8102
+ York,8103
+Lutz Jackson Coffey&,8134
+Marks,8219
+Marsh ,8235
+Mata-Hurley,8394
+Mathews Reed Adams&,8403
+Mayer ,8443
+Mcdonald Maldonado& Guerra,8521
+Mcdonald-Ayers,8524
+Mcdonald-Barnes,8525
+Mckinney-Nguyen,8577
+Mcpherson-Bryant,8613
+Melendez,8636
+Melendez-Osborne,8638
+Meza-Cobb,8702
+Miller ,8743
+Miller Griffith&&erson,8762
+Miller-Green,8792
+Miller-Robinson,8810
+Mitchell ,8851
+Mitchell-Patterson,8870
+Montgomery-Atkinson,8902
+Moody-Harris,8916
+Mooney Sanders Stanley&,8923
+Moore Richards& Smith,8940
+Moore-Edwards,8965
+Moran-Marks,9032
+Moreno,9037
+Morris Roberts& Castillo,9087
+Morton Haas Schwartz&,9127
+Munoz-Swanson,9183
+Murillo-Mcgee,9189
+Murphy-Miller,9212
+Neal Lopez& Parker,9273
+Nelson ,9291
+Newman,9318
+Nichols-Vazquez,9380
+Padilla Garcia Duncan&,9597
+Park& Abbott Brown,9626
+Parker ,9637
+Parrish-Benitez,9677
+Patterson Ortiz& Burch,9722
+Patton Sanchez Zimmerman&,9737
+Pearson& Thomas Reilly,9760
+Pena& Mckinney Glenn,9775
+Perez Mitchell& Harper,9817
+Perkins-Clark,9854
+Peters ,9877
+Peters& Shelton Cox,9881
+Peters-Davis,9886
+Peterson,9903
+Phillips-Andersen,9950
+ Blankenship,9998
+ Castaneda,10002
+ Curtis,10009
+ Hodge,10031
+ Holt,10033
+ Keller,10040
+ Ruiz,10082
+Pope ,10121
+Powell-Thompson,10171
+Proctor& Arias Mendez,10213
+Quinn Porter Griffith&,10229
+Quinn-Sanchez,10234
+Ramirez-Robinson,10272
+Ramsey& Malone Sanford,10297
+Raymond-Carr,10336
+Reeves& Miller Cruz,10371
+Reid Garcia& Diaz,10378
+Reyes ,10401
+Rhodes&,10429
+Rice ,10437
+Richard Lee Robertson&,10451
+Richards-Clark,10459
+Roberson-Conley,10569
+Roberson-Wong,10571
+Roberts Arroyo Harvey&,10574
+Roberts Hogan& Kim,10579
+Robinson ,10625
+Rodriguez& Fernandez Alvarado,10673
+Rodriguez,10678
+Rodriguez ,10687
+Rodriguez-Burke,10712
+Rodriguez-Richards,10739
+Rodriguez-Rose,10742
+Rollins-Griffin,10779
+Rubio-Watts,10873
+Ruiz Mejia Tran&,10879
+Russell& Gordon King,10894
+Russo-Mendez,10928
+Ryan& Jones Sanchez,10931
+Ryan& Torres Oneal,10933
+Salas Daniel& Alexander,10944
+Salinas,10953
+Salinas Terrell Villanueva&,10955
+Sanchez&,10971
+Sanchez-Alexander,10976
+Sanchez-Johnson,10984
+Sanchez-Weber,11000
+Schmidt& Mason Taylor,11082
+Schultz ,11119
+Schwartz-Miller,11133
+Shah ,11192
+Sherman,11244
+Simmons& Webster Mathis,11274
+Simmons Jacobs& Robinson,11278
+Smith& Gomez Miller,11364
+Smith& Mejia Phillips,11369
+Smith ,11395
+Smith Lewis& Weeks,11398
+Smith& Castaneda Peters,11422
+Smith Rose Chang&,11454
+Smith-Barnett,11462
+Smith-Buchanan,11471
+Smith-White,11553
+Smith-Williams,11555
+Snow-Patton,11563
+Snyder& Mullins Roberts,11566
+Snyder-Davis,11573
+Snyder-Mcfarland,11575
+Sons& Kennedy,11666
+Sons& Miller,11678
+Sons& Moore,11680
+Sons& Richards,11693
+Sons& Terrell,11712
+Sons& Walters,11719
+Sons& Webster,11725
+Sons Brown&,11742
+Sons Clark&,11748
+Sons Ellis&,11755
+Sons Howard&,11772
+Sons Ramsey&,11812
+Sons Santana&,11819
+Spencer-Bradley,11869
+Stanley,11891
+Stanley Gregory Carter&,11893
+Stark-Rodgers,11901
+Stevens,11938
+Stevens-Hooper,11951
+Stevens-Sanchez,11962
+Stevens-Thomas,11963
+Stewart-Garza,11974
+Stewart-Webster,11984
+Stone& Hogan Wright,11992
+Stone,11997
+Stone-Stout,12013
+Suarez-Flores,12034
+Sullivan-Thomas,12061
+Taylor& Brown Mills,12122
+Taylor Williams& Zavala,12135
+Taylor-Duke,12144
+Thomas Jones& Hill,12193
+Thompson ,12247
+Thompson&,12253
+Torres Williams Roberts&,12314
+Trujillo Atkinson&rews&,12372
+Tucker-Alvarado,12385
+Tyler Black& Young,12410
+Valdez-White,12433
+Vaughn-Norris,12481
+Vazquez,12485
+Vega ,12496
+Villanueva& Rivas Mitchell,12533
+Villanueva Wells& Ho,12536
+Wagner& Mccullough Martin,12575
+Walker-Martin,12623
+Walker-Robertson,12629
+Wallace,12640
+Walls,12665
+Ward-Mccall,12723
+Warren-Hubbard,12755
+Watkins& Williams Ramos,12782
+Watson-Owen,12807
+Watts& Bass Decker,12810
+Watts ,12812
+Watts-Torres,12822
+Webster-Bird,12873
+White ,12966
+Whitehead-Olsen,12996
+Wilcox-Rodriguez,13038
+Wiley,13040
+Williams& Wyatt Mcclure,13062
+Williams ,13073
+Williams Newman& Hill,13083
+Williams Rich& Baird,13087
+Williams Wood& Wallace,13096
+Williams Johnson Mills&,13105
+Williams-Barber,13112
+Williams-Kramer,13148
+Williams-Lloyd,13152
+Williamson-Dean,13162
+Williams-Solis,13174
+Williams-Stone,13175
+Wilson& Williams Kane,13207
+Wilson ,13212
+Wolfe-Petersen,13287
+Wolf-Romero,13291
+Wong-Liu,13301
+Woods ,13351
+Woods-Garcia,13358
+Wright-Jones,13397
+Yang-Allen,13420
+Yang-Shaw,13423
+Young-Washington,13469
+Zuniga Rogers& Jones,13493
