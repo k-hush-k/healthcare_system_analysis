@@ -1,0 +1,516 @@
+Name,Age,Gender,Blood_Type,patient_id,Medical_Condition,Date_of_Admission,Doctor,doctor_id,Hospital,hospital_id,Insurance_Provider,Billing_Amount,Admission_Type,Discharge_Date,Medication,Test_Results,Total_Date_Hospitalized
+Aaron Coleman,68,Male,O-,10,Asthma,5/15/2023,Jessica Smith,2900,Northern Health,1004,Aetna,4068.809277016755,Outpatient,5/15/2023,Penicillin,Abnormal,0
+Aaron Smith,80,Male,A+,40,Cancer,1/10/2022,Robert Smith,5424,Lakeview Community Hospital,1005,Aetna,50194.59487,Elective,1/14/2022,Aspirin,Abnormal,4
+Adam Beard,19,Female,B+,78,Hypertension,1/4/2023,James Johnson,2377,Westside Clinic,1003,Medicare,8636.575192962868,Outpatient,1/4/2023,Aspirin,Abnormal,0
+Adam Dalton,67,Male,O+,85,Hypertension,5/31/2023,James Smith,2436,Lakeview Community Hospital,1005,UnitedHealthcare,21258.00509,Elective,6/29/2023,Aspirin,Inconclusive,29
+Adam Ferguson,44,Male,O-,91,Hypertension,7/11/2019,David Smith,1628,Lakeview Community Hospital,1005,Aetna,20827.09156,Urgent,7/12/2019,Ibuprofen,Inconclusive,1
+Adam Fletcher,75,Male,B-,92,Arthritis,4/17/2021,Michael Brown,4532,Mercy Medical Center,1002,Aetna,43350.2072,Elective,5/10/2021,Ibuprofen,Abnormal,23
+Adam Murphy,73,Female,A-,109,Arthritis,8/17/2019,John Smith,3076,Westside Clinic,1003,Cigna,21071.51145,Elective,8/24/2019,Penicillin,Abnormal,7
+Adrian Black,33,Female,A-,130,Diabetes,7/9/2021,Robert Johnson,5378,Westside Clinic,1003,Aetna,10880.73322,Elective,8/8/2021,Paracetamol,Normal,30
+Adrian Howard,78,Male,AB+,134,Arthritis,4/11/2024,Jennifer Johnson,2715,Westside Clinic,1003,UnitedHealthcare,5361.394981,Urgent,4/29/2024,Paracetamol,Inconclusive,18
+Adrian Mcdonald,22,Male,B-,136,Obesity,4/20/2020,James Brown,2325,Lakeview Community Hospital,1005,Aetna,385.2308545908909,Outpatient,4/20/2020,Paracetamol,Normal,0
+Alan Gill,39,Male,B+,159,Arthritis,8/14/2022,James Brown,2325,Lakeview Community Hospital,1005,Cigna,1545.4067068765776,Outpatient,8/14/2022,Ibuprofen,Normal,0
+Alexander Case,56,Female,O+,213,Cancer,12/29/2019,Matthew Smith,4372,Northern Health,1004,Aetna,4035.337496090312,Outpatient,12/29/2019,Aspirin,Abnormal,0
+Alexander Richardson,71,Male,AB+,236,Arthritis,1/12/2020,Michael Williams,4721,Westside Clinic,1003,UnitedHealthcare,7180.106742,Emergency,1/22/2020,Lipitor,Abnormal,10
+Alexander Torres,42,Male,B-,241,Cancer,4/21/2022,Eric Johnson,1983,Lakeview Community Hospital,1005,UnitedHealthcare,25160.96045,Elective,4/27/2022,Penicillin,Normal,6
+Alexis Henderson,53,Female,B-,278,Asthma,1/11/2024,David Jones,1570,Mercy Medical Center,1002,Aetna,11740.2522,Emergency,2/6/2024,Paracetamol,Inconclusive,26
+Alicia Wilson,73,Female,O+,331,Arthritis,6/5/2021,Jennifer Hernandez,2707,Northern Health,1004,Cigna,5410.057560050618,Outpatient,6/5/2021,Penicillin,Abnormal,0
+Alicia Yates,20,Male,O-,333,Cancer,8/13/2022,Eric Johnson,1983,Lakeview Community Hospital,1005,Aetna,3561.657088,Emergency,9/9/2022,Paracetamol,Abnormal,27
+Alisha Jenkins,78,Female,B-,334,Arthritis,10/26/2023,Anthony Smith,497,Mercy Medical Center,1002,UnitedHealthcare,3200.686032053569,Outpatient,10/26/2023,Lipitor,Abnormal,0
+Allison Anderson,36,Male,A+,359,Diabetes,10/25/2023,Christopher Williams,1267,Northern Health,1004,Aetna,849.6037367877725,Outpatient,10/25/2023,Ibuprofen,Abnormal,0
+Allison Price,53,Male,AB+,378,Asthma,3/20/2022,Jennifer Johnson,2715,Westside Clinic,1003,Medicare,3562.513449721371,Outpatient,3/20/2022,Penicillin,Abnormal,0
+Amanda Adams,57,Male,O-,419,Arthritis,2/21/2020,John Smith,3076,Westside Clinic,1003,UnitedHealthcare,14798.17484,Elective,3/18/2020,Aspirin,Normal,26
+Amanda Cooper,71,Female,A+,434,Arthritis,9/23/2023,John Johnson,3022,Lakeview Community Hospital,1005,Blue Cross,8751.671077,Urgent,10/13/2023,Aspirin,Inconclusive,20
+Amanda Jackson,74,Female,O-,466,Arthritis,8/1/2019,Michael Williams,4721,Westside Clinic,1003,UnitedHealthcare,3144.439960873098,Outpatient,8/1/2019,Lipitor,Inconclusive,0
+Amanda Johnson,25,Male,A+,470,Hypertension,8/5/2023,William Johnson,6543,City General Hospital,1001,Medicare,27836.61809,Urgent,8/26/2023,Paracetamol,Inconclusive,21
+Amanda Sawyer,42,Male,B+,517,Cancer,1/21/2021,Christopher Williams,1267,Northern Health,1004,Medicare,3069.165511237359,Outpatient,1/21/2021,Lipitor,Normal,0
+Amber Anderson,30,Female,O-,544,Hypertension,1/9/2022,Jennifer Jones,2717,Northern Health,1004,Blue Cross,1779.3480393874152,Outpatient,1/9/2022,Aspirin,Abnormal,0
+Amber Robles,64,Female,AB+,593,Hypertension,12/30/2023,Jennifer Jones,2717,Northern Health,1004,Blue Cross,17084.20778,Emergency,1/13/2024,Lipitor,Inconclusive,14
+Amy Gaines,37,Female,A-,638,Arthritis,7/5/2023,David Jones,1570,Mercy Medical Center,1002,Blue Cross,347.8300188,Emergency,7/27/2023,Ibuprofen,Abnormal,22
+Amy Hoffman,45,Female,AB-,656,Hypertension,5/28/2023,Anthony Smith,497,Mercy Medical Center,1002,Aetna,27607.89836,Urgent,6/17/2023,Aspirin,Inconclusive,20
+Amy Huerta,74,Female,B+,659,Diabetes,3/31/2021,James Smith,2436,Lakeview Community Hospital,1005,Blue Cross,18498.08215,Emergency,4/13/2021,Ibuprofen,Abnormal,13
+Andre Pratt,62,Male,O+,729,Hypertension,12/24/2022,Robert Johnson,5378,Westside Clinic,1003,Blue Cross,1295.1189357182732,Outpatient,12/24/2022,Penicillin,Normal,0
+Andrea Riley,27,Male,A+,772,Obesity,9/11/2020,Andrew Williams,366,Mercy Medical Center,1002,UnitedHealthcare,2266.439106840996,Outpatient,9/11/2020,Paracetamol,Inconclusive,0
+Andrea Wallace,64,Female,O+,783,Asthma,8/15/2019,Michael Davis,4553,Lakeview Community Hospital,1005,Medicare,28350.03794,Urgent,8/31/2019,Lipitor,Inconclusive,16
+Andrew Callahan,31,Female,B-,800,Obesity,7/4/2021,Michael Johnson,4611,Northern Health,1004,Aetna,5130.947327941971,Outpatient,7/4/2021,Aspirin,Normal,0
+Andrew Daugherty,70,Female,O+,808,Obesity,5/29/2020,John Smith,3076,Westside Clinic,1003,Cigna,38755.9506,Emergency,6/28/2020,Lipitor,Inconclusive,30
+Andrew Wyatt,77,Male,B-,890,Arthritis,4/29/2022,David Johnson,1569,City General Hospital,1001,Cigna,35348.85662,Urgent,5/11/2022,Paracetamol,Normal,12
+Angela Brooks,65,Female,O+,924,Hypertension,7/22/2023,Lisa Smith,4064,City General Hospital,1001,Aetna,36164.15498,Elective,8/14/2023,Paracetamol,Normal,23
+Angela Ford,46,Female,AB-,937,Asthma,5/3/2023,Mary Smith,4288,Westside Clinic,1003,Blue Cross,12651.01867,Emergency,5/27/2023,Penicillin,Inconclusive,24
+Angela Wallace,24,Male,O-,1009,Obesity,1/2/2022,Jennifer Smith,2771,Westside Clinic,1003,UnitedHealthcare,16650.6206,Elective,1/3/2022,Penicillin,Normal,1
+Angie Maxwell,50,Male,AB+,1036,Diabetes,7/10/2022,Jennifer Johnson,2715,Westside Clinic,1003,Medicare,4804.246074131898,Outpatient,7/10/2022,Lipitor,Abnormal,0
+Anna Duarte,31,Female,AB-,1078,Diabetes,10/14/2021,David Johnson,1569,City General Hospital,1001,Blue Cross,7030.310987,Emergency,10/15/2021,Aspirin,Abnormal,1
+Anna Thompson,46,Female,AB-,1104,Diabetes,6/1/2023,Daniel Smith,1447,Mercy Medical Center,1002,Medicare,32668.45728,Emergency,6/29/2023,Penicillin,Abnormal,28
+Anthony House,18,Female,O+,1189,Hypertension,9/2/2020,Michael Brown,4532,Mercy Medical Center,1002,Aetna,6032.809263168316,Outpatient,9/2/2020,Paracetamol,Normal,0
+Anthony Olsen,41,Female,O+,1220,Cancer,11/4/2023,Christopher Davis,1154,Northern Health,1004,Blue Cross,12048.69599,Emergency,11/7/2023,Paracetamol,Abnormal,3
+Antonio Brown,66,Male,A+,1271,Asthma,1/10/2023,Robert Johnson,5378,Westside Clinic,1003,Aetna,9097.232303,Elective,1/25/2023,Aspirin,Inconclusive,15
+April Jones,37,Female,B-,1299,Obesity,11/17/2019,Jessica Smith,2900,Northern Health,1004,Medicare,15528.37325,Emergency,11/29/2019,Penicillin,Abnormal,12
+April Owen,55,Male,B-,1308,Cancer,8/26/2023,James Johnson,2377,Westside Clinic,1003,UnitedHealthcare,832.8501131836572,Outpatient,8/26/2023,Lipitor,Inconclusive,0
+Ashley Farmer,77,Female,AB+,1372,Diabetes,9/20/2023,Michael Davis,4553,Lakeview Community Hospital,1005,UnitedHealthcare,28228.69472,Urgent,10/8/2023,Paracetamol,Inconclusive,18
+Ashley Mcdonald,26,Female,B-,1415,Asthma,7/17/2021,Robert Smith,5424,Lakeview Community Hospital,1005,UnitedHealthcare,47554.2298,Urgent,8/15/2021,Penicillin,Abnormal,29
+Ashley Pittman,20,Female,B+,1441,Obesity,6/19/2022,Christopher Davis,1154,Northern Health,1004,Blue Cross,32934.03643,Urgent,6/26/2022,Ibuprofen,Inconclusive,7
+Barbara Boyd,19,Female,AB-,1535,Arthritis,12/26/2021,Jennifer Johnson,2715,Westside Clinic,1003,Medicare,34913.89812,Urgent,1/14/2022,Aspirin,Normal,19
+Barbara Williams,61,Male,B-,1567,Obesity,3/10/2023,Jessica Smith,2900,Northern Health,1004,Blue Cross,43039.83059,Urgent,3/29/2023,Lipitor,Inconclusive,19
+Barry Ortiz,26,Male,A-,1576,Arthritis,8/10/2022,Matthew Smith,4372,Northern Health,1004,Aetna,47219.66126,Urgent,8/16/2022,Paracetamol,Normal,6
+Benjamin Foster,39,Male,A+,1603,Arthritis,3/10/2020,Matthew Smith,4372,Northern Health,1004,Medicare,25916.75416,Urgent,3/28/2020,Ibuprofen,Abnormal,18
+Billy Goodman,79,Female,O-,1699,Obesity,10/30/2020,John Jones,3023,Northern Health,1004,Aetna,23278.83654,Elective,11/13/2020,Ibuprofen,Normal,14
+Billy Quinn,60,Female,B-,1704,Arthritis,5/23/2022,David Smith,1628,Lakeview Community Hospital,1005,Medicare,8693.259970825427,Outpatient,5/23/2022,Paracetamol,Abnormal,0
+Bobby Jackson,30,Male,B-,1720,Cancer,1/31/2024,Matthew Smith,4372,Northern Health,1004,Blue Cross,2576.5254981982694,Outpatient,1/31/2024,Paracetamol,Normal,0
+Bradley Blackburn,52,Male,AB+,1747,Arthritis,1/17/2023,Robert Johnson,5378,Westside Clinic,1003,UnitedHealthcare,3625.6247323939865,Outpatient,1/17/2023,Lipitor,Inconclusive,0
+Brandon Brooks,64,Female,B-,1792,Hypertension,4/14/2020,John Smith,3076,Westside Clinic,1003,Medicare,22624.58747,Elective,4/26/2020,Ibuprofen,Normal,12
+Brandon Edwards,38,Male,AB+,1799,Hypertension,12/14/2021,Jennifer Jones,2717,Northern Health,1004,UnitedHealthcare,14950.57592,Emergency,1/12/2022,Ibuprofen,Inconclusive,29
+Brandy Moore,41,Female,A-,1870,Asthma,5/28/2020,John Johnson,3022,Lakeview Community Hospital,1005,Blue Cross,15251.82418,Urgent,6/6/2020,Lipitor,Normal,9
+Brenda Stanley,52,Male,O+,1920,Diabetes,1/21/2020,James Johnson,2377,Westside Clinic,1003,Blue Cross,14049.46705,Elective,2/15/2020,Lipitor,Normal,25
+Brent Thompson,75,Male,O+,1942,Arthritis,11/19/2019,John Johnson,3022,Lakeview Community Hospital,1005,Cigna,15878.12801,Urgent,12/19/2019,Penicillin,Normal,30
+Brian Downs,39,Male,AB-,1987,Obesity,7/7/2022,Daniel Smith,1447,Mercy Medical Center,1002,Cigna,4352.56423091674,Outpatient,7/7/2022,Penicillin,Abnormal,0
+Brian Garcia,37,Male,O-,1995,Obesity,8/18/2019,Robert Johnson,5378,Westside Clinic,1003,Aetna,37488.05698,Emergency,8/26/2019,Ibuprofen,Abnormal,8
+Brian Harrison,64,Female,AB-,2004,Arthritis,10/1/2023,James Smith,2436,Lakeview Community Hospital,1005,UnitedHealthcare,25531.93342,Urgent,10/19/2023,Lipitor,Normal,18
+Brian Wilkins,36,Male,AB-,2078,Diabetes,4/6/2022,Christopher Williams,1267,Northern Health,1004,Blue Cross,1683.9574624959666,Outpatient,4/6/2022,Aspirin,Inconclusive,0
+Brittany Griffin,61,Male,AB-,2136,Obesity,6/29/2022,John Smith,3076,Westside Clinic,1003,Medicare,51057.19741,Emergency,7/28/2022,Penicillin,Normal,29
+Brittney Thornton,68,Male,O-,2189,Cancer,1/1/2024,Michael Johnson,4611,Northern Health,1004,Cigna,2129.9664044438928,Outpatient,1/1/2024,Aspirin,Normal,0
+Bruce Evans,82,Female,B+,2214,Arthritis,10/13/2019,Daniel Smith,1447,Mercy Medical Center,1002,Blue Cross,4798.416027842769,Outpatient,10/13/2019,Lipitor,Inconclusive,0
+Cameron Phillips,33,Female,A-,2307,Hypertension,8/16/2023,Michael Davis,4553,Lakeview Community Hospital,1005,Cigna,629.8784292831156,Outpatient,8/16/2023,Paracetamol,Abnormal,0
+Carl Valdez,54,Female,A+,2330,Cancer,5/21/2020,Andrew Williams,366,Mercy Medical Center,1002,Medicare,15141.43375,Urgent,6/20/2020,Ibuprofen,Normal,30
+Carol Hammond,72,Female,B-,2388,Cancer,11/7/2019,William Miller,6554,Westside Clinic,1003,Cigna,8840.751991243947,Outpatient,11/7/2019,Penicillin,Normal,0
+Caroline Morris,22,Male,AB+,2418,Obesity,2/8/2022,Mary Smith,4288,Westside Clinic,1003,Blue Cross,5426.824157521847,Outpatient,2/8/2022,Aspirin,Normal,0
+Caroline Peterson,29,Female,O-,2421,Arthritis,1/17/2023,William Johnson,6543,City General Hospital,1001,UnitedHealthcare,28181.79659,Urgent,2/12/2023,Aspirin,Normal,26
+Carolyn Rogers,43,Male,O+,2444,Obesity,3/8/2020,Michael Davis,4553,Lakeview Community Hospital,1005,Medicare,358.6927442311257,Outpatient,3/8/2020,Aspirin,Normal,0
+Carolyn Santos,74,Male,O-,2446,Arthritis,1/3/2024,William Miller,6554,Westside Clinic,1003,Medicare,6577.836430476207,Outpatient,1/3/2024,Penicillin,Normal,0
+Carrie Green,25,Male,A-,2459,Obesity,6/28/2023,Mary Smith,4288,Westside Clinic,1003,UnitedHealthcare,4985.576546906458,Outpatient,6/28/2023,Lipitor,Inconclusive,0
+Carrie Vazquez,69,Male,O+,2466,Asthma,3/18/2020,Michael Smith,4693,Northern Health,1004,Aetna,6096.590724242861,Outpatient,3/18/2020,Ibuprofen,Inconclusive,0
+Catherine Green,59,Male,A+,2528,Diabetes,8/11/2022,David Smith,1628,Lakeview Community Hospital,1005,Aetna,4461.579469588095,Outpatient,8/11/2022,Aspirin,Abnormal,0
+Cathy Anderson,24,Male,O-,2549,Arthritis,8/15/2021,Robert Smith,5424,Lakeview Community Hospital,1005,Aetna,3081.245477,Emergency,9/11/2021,Penicillin,Normal,27
+Chad Castro,23,Female,A+,2568,Arthritis,6/17/2020,Jennifer Jones,2717,Northern Health,1004,UnitedHealthcare,17672.35511,Emergency,7/12/2020,Ibuprofen,Normal,25
+Chad Coffey,59,Male,A+,2570,Diabetes,10/14/2021,Jennifer Hernandez,2707,Northern Health,1004,UnitedHealthcare,6776.691511498578,Outpatient,10/14/2021,Penicillin,Normal,0
+Charles Brown,45,Female,AB-,2615,Hypertension,11/20/2020,David Johnson,1569,City General Hospital,1001,UnitedHealthcare,39217.97888,Elective,12/12/2020,Paracetamol,Abnormal,22
+Charles Fischer,23,Female,AB+,2628,Arthritis,9/2/2022,Jennifer Johnson,2715,Westside Clinic,1003,Cigna,1735.942986516054,Outpatient,9/2/2022,Ibuprofen,Normal,0
+Charles Hopkins ,51,Female,O-,2647,Cancer,1/15/2021,Christopher Smith,1247,Northern Health,1004,UnitedHealthcare,29775.22667,Emergency,1/20/2021,Ibuprofen,Abnormal,5
+Charles Velez,48,Male,A-,2695,Arthritis,8/3/2021,John Smith,3076,Westside Clinic,1003,Blue Cross,5190.452726309879,Outpatient,8/3/2021,Lipitor,Abnormal,0
+Chase Warren,75,Male,B-,2712,Cancer,7/14/2019,John Johnson,3022,Lakeview Community Hospital,1005,UnitedHealthcare,30228.80383,Elective,7/16/2019,Penicillin,Abnormal,2
+Chelsea Bailey,68,Female,B-,2714,Cancer,2/14/2023,Christopher Williams,1267,Northern Health,1004,Cigna,2906.000606,Emergency,2/19/2023,Penicillin,Inconclusive,5
+Chelsea Bird,60,Male,O-,2715,Obesity,4/26/2024,David Jones,1570,Mercy Medical Center,1002,UnitedHealthcare,10240.71656,Emergency,5/18/2024,Ibuprofen,Abnormal,22
+Cheryl Deleon,48,Female,B+,2741,Arthritis,4/25/2023,Michael Smith,4693,Northern Health,1004,Aetna,3502.9397087775437,Outpatient,4/25/2023,Ibuprofen,Normal,0
+Cheryl Smith ,68,Female,AB+,2769,Asthma,1/26/2024,Jennifer Jones,2717,Northern Health,1004,Blue Cross,19212.23663,Emergency,2/1/2024,Paracetamol,Inconclusive,6
+Chris Hunter,22,Female,AB+,2792,Diabetes,5/9/2021,Christopher Davis,1154,Northern Health,1004,Aetna,28292.42323,Emergency,5/17/2021,Aspirin,Normal,8
+Christina Crawford Dds,19,Male,A+,2837,Hypertension,10/24/2022,Andrew Williams,366,Mercy Medical Center,1002,Blue Cross,1810.5581135480077,Outpatient,10/24/2022,Aspirin,Abnormal,0
+Christina Howell,68,Male,O+,2851,Hypertension,4/22/2020,Richard Smith,5283,City General Hospital,1001,UnitedHealthcare,14923.30652,Emergency,5/1/2020,Ibuprofen,Normal,9
+Christina Nelson,79,Male,AB-,2870,Hypertension,1/27/2021,Christopher Davis,1154,Northern Health,1004,Aetna,26424.35874,Urgent,2/20/2021,Ibuprofen,Inconclusive,24
+Christine Scott,38,Female,A-,2935,Diabetes,9/23/2019,Andrew Williams,366,Mercy Medical Center,1002,Cigna,7350.78569,Urgent,10/6/2019,Penicillin,Normal,13
+Christine Snyder,27,Female,B-,2939,Asthma,11/11/2022,James Johnson,2377,Westside Clinic,1003,Blue Cross,31466.05093,Elective,11/30/2022,Ibuprofen,Normal,19
+Christine Thomas,19,Female,AB-,2940,Arthritis,5/17/2023,Michael Williams,4721,Westside Clinic,1003,UnitedHealthcare,6453.767785,Emergency,5/21/2023,Paracetamol,Normal,4
+Christopher Chambers,45,Female,AB-,2982,Hypertension,11/18/2020,Lisa Smith,4064,City General Hospital,1001,Medicare,8694.355212,Urgent,12/5/2020,Aspirin,Abnormal,17
+Christopher Gross,24,Female,AB+,3027,Diabetes,12/26/2023,Michael Johnson,4611,Northern Health,1004,Blue Cross,45408.02296,Emergency,1/11/2024,Aspirin,Abnormal,16
+Christopher Hernandez,21,Female,O-,3033,Asthma,2/16/2022,Christopher Davis,1154,Northern Health,1004,Cigna,3947.243656504733,Outpatient,2/16/2022,Penicillin,Inconclusive,0
+Christopher Lopez,51,Female,A-,3069,Hypertension,3/10/2024,Jessica Johnson,2864,Westside Clinic,1003,Aetna,49547.336,Urgent,4/8/2024,Lipitor,Inconclusive,29
+Christopher Mendoza,82,Female,O-,3084,Asthma,4/26/2021,Robert Smith,5424,Lakeview Community Hospital,1005,Cigna,39440.75651,Elective,4/30/2021,Aspirin,Normal,4
+Christy Nielsen,42,Male,O+,3186,Cancer,4/22/2020,Jessica Smith,2900,Northern Health,1004,UnitedHealthcare,5902.638292347357,Outpatient,4/22/2020,Paracetamol,Inconclusive,0
+Cindy Williams,46,Female,A-,3222,Obesity,8/6/2019,James Smith,2436,Lakeview Community Hospital,1005,Blue Cross,21401.52106,Urgent,8/9/2019,Penicillin,Abnormal,3
+Clifford Randolph,54,Female,O-,3247,Obesity,10/21/2023,Michael Williams,4721,Westside Clinic,1003,Blue Cross,33221.76935,Emergency,10/22/2023,Paracetamol,Inconclusive,1
+Colleen Allen,80,Female,A-,3292,Cancer,11/9/2023,Michael Smith,4693,Northern Health,1004,Cigna,39540.2696,Urgent,11/11/2023,Lipitor,Abnormal,2
+Colleen Beltran,33,Female,B-,3295,Arthritis,5/21/2019,David Johnson,1569,City General Hospital,1001,UnitedHealthcare,27554.0503,Emergency,6/15/2019,Penicillin,Normal,25
+Connor Jenkins,61,Female,AB-,3322,Asthma,8/10/2023,David Smith,1628,Lakeview Community Hospital,1005,UnitedHealthcare,8783.543728,Elective,9/9/2023,Paracetamol,Normal,30
+Cory Mccann,62,Male,B-,3350,Obesity,12/7/2022,David Smith,1628,Lakeview Community Hospital,1005,Medicare,29420.26765,Urgent,12/14/2022,Paracetamol,Inconclusive,7
+Courtney Weber,52,Female,O+,3399,Cancer,12/5/2019,Jennifer Hernandez,2707,Northern Health,1004,Cigna,2840.939142,Urgent,12/31/2019,Paracetamol,Inconclusive,26
+Craig Paul,66,Male,A-,3417,Hypertension,5/11/2021,Michael Smith,4693,Northern Health,1004,Cigna,41207.33807,Urgent,6/10/2021,Aspirin,Inconclusive,30
+Craig Rush,52,Male,B-,3420,Cancer,10/30/2020,Andrew Williams,366,Mercy Medical Center,1002,Blue Cross,4933.870610265989,Outpatient,10/30/2020,Penicillin,Normal,0
+Craig Taylor,68,Female,AB-,3421,Diabetes,12/29/2022,Michael Brown,4532,Mercy Medical Center,1002,Blue Cross,20320.06038,Urgent,1/10/2023,Penicillin,Abnormal,12
+Curtis Ramirez,80,Female,O+,3486,Diabetes,12/24/2020,Eric Johnson,1983,Lakeview Community Hospital,1005,Cigna,11286.08082,Urgent,12/31/2020,Penicillin,Inconclusive,7
+Cynthia Bass,44,Female,B+,3494,Cancer,8/10/2023,David Jones,1570,Mercy Medical Center,1002,Blue Cross,36349.1824,Urgent,8/13/2023,Penicillin,Inconclusive,3
+Cynthia Rodriguez,67,Female,A-,3547,Diabetes,6/22/2022,David Smith,1628,Lakeview Community Hospital,1005,Cigna,3778.3781110865466,Outpatient,6/22/2022,Ibuprofen,Inconclusive,0
+Cynthia Scott,68,Female,O-,3552,Obesity,4/25/2020,Richard Smith,5283,City General Hospital,1001,Cigna,2635.89912,Urgent,4/26/2020,Lipitor,Inconclusive,1
+Cynthia Taylor,32,Male,A-,3560,Obesity,5/19/2020,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Cigna,10943.88284,Urgent,6/4/2020,Ibuprofen,Normal,16
+Dan Fox,67,Female,AB-,3596,Diabetes,7/3/2020,Richard Smith,5283,City General Hospital,1001,Blue Cross,18998.71528,Elective,7/5/2020,Ibuprofen,Normal,2
+Daniel Davis,62,Male,O-,3657,Diabetes,1/1/2024,Jessica Smith,2900,Northern Health,1004,Aetna,47061.14132,Emergency,1/8/2024,Penicillin,Inconclusive,7
+Daniel Miller,61,Male,AB+,3720,Obesity,9/8/2022,Michael Johnson,4611,Northern Health,1004,Medicare,21320.29231,Urgent,10/3/2022,Paracetamol,Abnormal,25
+Daniel Miller,65,Male,AB+,3722,Diabetes,11/30/2023,Anthony Smith,497,Mercy Medical Center,1002,Medicare,16828.64467,Emergency,12/26/2023,Aspirin,Normal,26
+Daniel Nolan,61,Female,A+,3736,Diabetes,4/6/2020,James Brown,2325,Lakeview Community Hospital,1005,Medicare,1927.4280196753705,Outpatient,4/6/2020,Paracetamol,Inconclusive,0
+Daniel Oconnor,75,Male,AB+,3737,Diabetes,12/5/2022,John Jones,3023,Northern Health,1004,Blue Cross,42014.42604,Elective,12/16/2022,Aspirin,Normal,11
+Daniel Phillips,38,Male,A+,3741,Arthritis,12/9/2023,Christopher Smith,1247,Northern Health,1004,UnitedHealthcare,3801.2316539020935,Outpatient,12/9/2023,Aspirin,Inconclusive,0
+Daniel Wilson,18,Female,A-,3789,Diabetes,2/16/2023,William Johnson,6543,City General Hospital,1001,Blue Cross,24901.13631,Emergency,2/26/2023,Penicillin,Normal,10
+Danielle Harrington Dds,65,Male,A-,3810,Arthritis,7/24/2021,Christopher Brown,1133,Westside Clinic,1003,Cigna,24622.51202,Urgent,8/12/2021,Aspirin,Normal,19
+Danny Guzman,44,Female,AB-,3843,Hypertension,8/18/2020,Richard Smith,5283,City General Hospital,1001,Blue Cross,18156.57227,Emergency,9/6/2020,Penicillin,Inconclusive,19
+Darin Marquez,81,Female,B+,3850,Obesity,3/4/2023,William Miller,6554,Westside Clinic,1003,Medicare,46956.6893,Urgent,3/10/2023,Lipitor,Abnormal,6
+David Alvarez,77,Male,A+,3896,Diabetes,2/25/2023,Michael Johnson,4611,Northern Health,1004,Medicare,8464.13523348431,Outpatient,2/25/2023,Aspirin,Normal,0
+David Chase,31,Female,AB-,3921,Cancer,8/24/2019,Michael Brown,4532,Mercy Medical Center,1002,Aetna,4107.037429157122,Outpatient,8/24/2019,Lipitor,Normal,0
+David Hawkins,47,Male,B+,3975,Arthritis,9/11/2021,David Smith,1628,Lakeview Community Hospital,1005,Cigna,38641.06164,Emergency,10/10/2021,Aspirin,Inconclusive,29
+David Hudson,65,Female,AB+,3991,Obesity,9/10/2022,Andrew Williams,366,Mercy Medical Center,1002,UnitedHealthcare,14268.93376,Emergency,9/23/2022,Penicillin,Normal,13
+David Moore,79,Female,O+,4053,Arthritis,10/11/2021,David Jones,1570,Mercy Medical Center,1002,Blue Cross,25633.50238,Elective,10/16/2021,Penicillin,Inconclusive,5
+David Spears,65,Male,A+,4118,Hypertension,7/11/2020,David Williams,1655,Lakeview Community Hospital,1005,UnitedHealthcare,26610.99855,Urgent,8/1/2020,Aspirin,Normal,21
+David Stephens,39,Female,A+,4122,Cancer,3/4/2024,Daniel Smith,1447,Mercy Medical Center,1002,Medicare,187.6722549139577,Outpatient,3/4/2024,Ibuprofen,Normal,0
+David Watts,35,Male,AB+,4144,Obesity,1/27/2023,Eric Johnson,1983,Lakeview Community Hospital,1005,Medicare,11938.37159,Emergency,1/28/2023,Ibuprofen,Normal,1
+Dawn Moore,73,Male,AB+,4183,Asthma,6/8/2022,Daniel Smith,1447,Mercy Medical Center,1002,Blue Cross,36698.51234,Urgent,6/12/2022,Aspirin,Normal,4
+Dawn Robertson,52,Male,B+,4187,Diabetes,1/12/2024,John Smith,3076,Westside Clinic,1003,UnitedHealthcare,4760.711935524781,Outpatient,1/12/2024,Aspirin,Normal,0
+Deanna Henderson,34,Male,A-,4205,Asthma,10/22/2020,Matthew Smith,4372,Northern Health,1004,Medicare,40097.19856,Urgent,11/15/2020,Lipitor,Normal,24
+Deanna Martin,76,Female,A-,4207,Cancer,6/8/2019,Christopher Davis,1154,Northern Health,1004,Cigna,34919.36702,Elective,6/11/2019,Paracetamol,Inconclusive,3
+Debbie Richmond,84,Female,A+,4230,Cancer,3/15/2020,Michael Williams,4721,Westside Clinic,1003,Cigna,45237.94253,Elective,4/7/2020,Aspirin,Inconclusive,23
+Deborah Pearson,37,Male,A+,4260,Obesity,1/5/2022,David Williams,1655,Lakeview Community Hospital,1005,Blue Cross,25051.50137,Elective,2/4/2022,Paracetamol,Normal,30
+Dennis Gutierrez,69,Female,A+,4346,Diabetes,6/28/2020,Robert Johnson,5378,Westside Clinic,1003,Cigna,10307.14095,Emergency,7/27/2020,Ibuprofen,Normal,29
+Dennis Hall,36,Male,A-,4348,Cancer,5/30/2022,Mary Smith,4288,Westside Clinic,1003,UnitedHealthcare,19997.58044,Urgent,6/5/2022,Lipitor,Abnormal,6
+Derek Freeman,58,Male,A+,4368,Hypertension,12/2/2020,John Jones,3023,Northern Health,1004,UnitedHealthcare,5036.261286,Urgent,12/31/2020,Paracetamol,Abnormal,29
+Derek Johnson,27,Male,O-,4375,Arthritis,7/7/2019,Jessica Johnson,2864,Westside Clinic,1003,Blue Cross,4412.179084133361,Outpatient,7/7/2019,Ibuprofen,Inconclusive,0
+Derek White,44,Female,B+,4392,Diabetes,12/24/2021,William Miller,6554,Westside Clinic,1003,Aetna,9144.674333,Elective,1/3/2022,Paracetamol,Normal,10
+Derrick Wells,35,Male,O-,4412,Cancer,9/2/2021,Michael Williams,4721,Westside Clinic,1003,Blue Cross,24910.98064,Elective,9/22/2021,Ibuprofen,Inconclusive,20
+Diana Hanson,75,Male,A-,4452,Diabetes,6/18/2023,John Johnson,3022,Lakeview Community Hospital,1005,Medicare,13361.14256,Emergency,7/3/2023,Aspirin,Inconclusive,15
+Donald Williams,36,Male,AB+,4578,Asthma,3/17/2022,Jennifer Jones,2717,Northern Health,1004,Blue Cross,8829.67843,Elective,3/20/2022,Lipitor,Abnormal,3
+Donna Horne,82,Female,B+,4594,Arthritis,9/22/2023,Jennifer Smith,2771,Westside Clinic,1003,Medicare,812.2766401674752,Outpatient,9/22/2023,Penicillin,Abnormal,0
+Donna Roberson,34,Male,B+,4612,Arthritis,8/24/2021,Matthew Smith,4372,Northern Health,1004,Aetna,1307.1568725662758,Outpatient,8/24/2021,Ibuprofen,Inconclusive,0
+Donna Rowe,59,Female,O+,4616,Asthma,8/14/2020,Jessica Johnson,2864,Westside Clinic,1003,Cigna,5030.064917487744,Outpatient,8/14/2020,Penicillin,Normal,0
+Douglas King,80,Male,B-,4656,Arthritis,12/6/2020,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Cigna,18251.21188,Elective,12/11/2020,Paracetamol,Abnormal,5
+Dustin Miller,53,Female,AB-,4700,Hypertension,4/9/2023,Jessica Johnson,2864,Westside Clinic,1003,Blue Cross,7325.975406,Urgent,4/29/2023,Lipitor,Normal,20
+Edwin Blevins,49,Female,B+,4793,Diabetes,11/12/2022,Michael Williams,4721,Westside Clinic,1003,Aetna,13991.3357,Elective,11/27/2022,Paracetamol,Abnormal,15
+Elijah Liu,82,Male,A+,4819,Diabetes,4/16/2023,Michael Williams,4721,Westside Clinic,1003,UnitedHealthcare,2203.527641,Urgent,5/10/2023,Aspirin,Inconclusive,24
+Elizabeth Glover,68,Male,AB-,4862,Obesity,1/15/2022,Michael Davis,4553,Lakeview Community Hospital,1005,Aetna,20567.25627,Elective,1/23/2022,Paracetamol,Abnormal,8
+Elizabeth Robinson,19,Female,AB+,4918,Arthritis,6/1/2023,John Johnson,3022,Lakeview Community Hospital,1005,Medicare,21830.44717,Urgent,6/20/2023,Paracetamol,Inconclusive,19
+Elizabeth Rose,72,Male,B+,4922,Asthma,1/21/2020,Robert Johnson,5378,Westside Clinic,1003,Aetna,37795.31683,Urgent,1/24/2020,Aspirin,Inconclusive,3
+Elizabeth Wang,74,Female,AB-,4940,Diabetes,7/5/2021,David Johnson,1569,City General Hospital,1001,Cigna,32667.24652,Emergency,7/15/2021,Paracetamol,Abnormal,10
+Emily Boyle,26,Female,AB+,4962,Asthma,5/9/2021,David Smith,1628,Lakeview Community Hospital,1005,Medicare,16046.84137,Urgent,6/8/2021,Aspirin,Abnormal,30
+Eric Brown,22,Female,O+,5027,Obesity,2/7/2022,William Miller,6554,Westside Clinic,1003,Cigna,35363.96529,Urgent,2/8/2022,Aspirin,Abnormal,1
+Eric Martinez,75,Male,O-,5073,Arthritis,5/20/2019,Jessica Johnson,2864,Westside Clinic,1003,Cigna,6035.61721,Emergency,6/14/2019,Paracetamol,Inconclusive,25
+Eric Roberts,70,Female,B-,5084,Hypertension,6/30/2023,James Smith,2436,Lakeview Community Hospital,1005,UnitedHealthcare,2304.4291027724157,Outpatient,6/30/2023,Penicillin,Abnormal,0
+Erica Bush,37,Male,B-,5115,Hypertension,3/1/2020,Lisa Smith,4064,City General Hospital,1001,Blue Cross,49584.04037,Elective,3/8/2020,Paracetamol,Abnormal,7
+Erica Henderson,55,Male,O+,5122,Asthma,4/17/2021,John Johnson,3022,Lakeview Community Hospital,1005,Cigna,50374.08062,Elective,4/18/2021,Penicillin,Inconclusive,1
+Erik Johnson,28,Female,B+,5142,Diabetes,7/25/2021,Robert Smith,5424,Lakeview Community Hospital,1005,Cigna,25632.30207,Elective,8/6/2021,Aspirin,Abnormal,12
+Erika Savage,46,Male,B-,5167,Cancer,7/25/2021,Jennifer Hernandez,2707,Northern Health,1004,Medicare,22814.16413,Elective,8/19/2021,Lipitor,Inconclusive,25
+Ernest Wilson,28,Female,O-,5214,Diabetes,9/23/2023,Michael Smith,4693,Northern Health,1004,UnitedHealthcare,4640.458243303689,Outpatient,9/23/2023,Aspirin,Abnormal,0
+Evan Hensley,47,Female,B-,5232,Hypertension,10/25/2023,Christopher Smith,1247,Northern Health,1004,Blue Cross,161.76144749602548,Outpatient,10/25/2023,Penicillin,Inconclusive,0
+Gail Goodwin,50,Male,B+,5340,Diabetes,9/7/2020,Daniel Smith,1447,Mercy Medical Center,1002,Cigna,30110.36975,Elective,9/24/2020,Aspirin,Normal,17
+Gerald Johnson,83,Male,AB+,5435,Hypertension,5/20/2022,David Jones,1570,Mercy Medical Center,1002,Aetna,23703.51888,Emergency,5/29/2022,Ibuprofen,Abnormal,9
+Gerald Reynolds,80,Male,B+,5436,Diabetes,11/27/2019,Michael Davis,4553,Lakeview Community Hospital,1005,Blue Cross,885.2391782791119,Outpatient,11/27/2019,Paracetamol,Abnormal,0
+Gina Garner,24,Male,A-,5449,Obesity,5/16/2022,Daniel Smith,1447,Mercy Medical Center,1002,Medicare,3071.5143884672634,Outpatient,5/16/2022,Aspirin,Inconclusive,0
+Gregory Harris,59,Female,O-,5529,Cancer,12/23/2020,Christopher Brown,1133,Westside Clinic,1003,Medicare,21037.37404,Emergency,1/2/2021,Paracetamol,Normal,10
+Gregory Walker,53,Female,AB+,5561,Arthritis,8/20/2019,William Johnson,6543,City General Hospital,1001,Blue Cross,20638.14927,Elective,9/14/2019,Ibuprofen,Normal,25
+Hailey Solis,71,Male,AB+,5575,Asthma,9/30/2022,Michael Brown,4532,Mercy Medical Center,1002,Blue Cross,1753.442597930698,Outpatient,9/30/2022,Paracetamol,Normal,0
+Haley Anderson,64,Female,B+,5579,Cancer,9/11/2020,William Miller,6554,Westside Clinic,1003,Cigna,28111.45313,Elective,9/14/2020,Paracetamol,Normal,3
+Haley Bentley,18,Female,A-,5580,Hypertension,1/16/2020,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Aetna,4894.229671975468,Outpatient,1/16/2020,Lipitor,Abnormal,0
+Heather Baker,21,Female,AB+,5644,Obesity,12/13/2022,Christopher Smith,1247,Northern Health,1004,Aetna,7424.118129,Elective,12/17/2022,Penicillin,Normal,4
+Heather Boyer,71,Female,B-,5648,Obesity,9/20/2023,Robert Smith,5424,Lakeview Community Hospital,1005,Blue Cross,3411.0796184026226,Outpatient,9/20/2023,Penicillin,Inconclusive,0
+Heather Buckley,48,Male,B-,5653,Arthritis,5/19/2020,Michael Johnson,4611,Northern Health,1004,Aetna,46387.64359,Urgent,5/30/2020,Ibuprofen,Inconclusive,11
+Heather Contreras,34,Female,B+,5660,Asthma,11/15/2021,William Johnson,6543,City General Hospital,1001,Aetna,43782.20632,Emergency,11/29/2021,Lipitor,Inconclusive,14
+Heather Fischer,70,Female,O-,5673,Obesity,7/12/2019,James Brown,2325,Lakeview Community Hospital,1005,Medicare,23542.74187,Urgent,8/9/2019,Ibuprofen,Normal,28
+Heidi Carlson,30,Male,A-,5738,Cancer,10/13/2019,John Johnson,3022,Lakeview Community Hospital,1005,Aetna,15267.30113,Elective,11/8/2019,Penicillin,Abnormal,26
+Heidi Douglas,74,Male,B-,5740,Arthritis,10/12/2019,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Blue Cross,41560.1461,Urgent,10/31/2019,Lipitor,Inconclusive,19
+Helen Reed,63,Female,A+,5759,Hypertension,8/14/2022,Jennifer Johnson,2715,Westside Clinic,1003,Blue Cross,2243.961585,Elective,9/7/2022,Ibuprofen,Normal,24
+Holly Holland,50,Male,B+,5797,Diabetes,3/18/2023,James Smith,2436,Lakeview Community Hospital,1005,Medicare,23857.82829,Elective,4/7/2023,Ibuprofen,Abnormal,20
+Jack Gonzalez,47,Male,B-,5855,Cancer,9/5/2019,William Johnson,6543,City General Hospital,1001,Cigna,3152.782631117004,Outpatient,9/5/2019,Penicillin,Normal,0
+Jackie Wagner,49,Male,O-,5866,Obesity,5/13/2023,James Johnson,2377,Westside Clinic,1003,Cigna,46094.63674,Urgent,6/10/2023,Paracetamol,Abnormal,28
+Jacob Lee,39,Female,AB+,5896,Diabetes,12/14/2021,William Johnson,6543,City General Hospital,1001,Aetna,1120.0024756583932,Outpatient,12/14/2021,Lipitor,Abnormal,0
+Jacqueline Nelson,26,Male,B+,5952,Cancer,9/13/2021,Christopher Brown,1133,Westside Clinic,1003,Aetna,2748.2117778436145,Outpatient,9/13/2021,Ibuprofen,Inconclusive,0
+Jacqueline Swanson,50,Male,AB-,5961,Asthma,5/13/2021,Michael Johnson,4611,Northern Health,1004,Blue Cross,19554.00805,Emergency,6/12/2021,Ibuprofen,Normal,30
+James Armstrong,33,Male,AB+,5994,Hypertension,9/24/2021,Christopher Davis,1154,Northern Health,1004,Medicare,27388.25253,Emergency,10/15/2021,Ibuprofen,Inconclusive,21
+James Gray,38,Male,B+,6080,Hypertension,1/1/2021,John Smith,3076,Westside Clinic,1003,Aetna,25621.65735,Elective,1/26/2021,Aspirin,Normal,25
+James Horn,85,Male,O+,6093,Cancer,9/13/2019,Michael Smith,4693,Northern Health,1004,Aetna,28123.61327,Emergency,9/15/2019,Paracetamol,Inconclusive,2
+James King,47,Male,A+,6118,Diabetes,7/30/2019,James Smith,2436,Lakeview Community Hospital,1005,Blue Cross,30988.18544,Urgent,8/27/2019,Paracetamol,Abnormal,28
+James Reynolds,69,Female,B+,6178,Arthritis,8/20/2022,Robert Johnson,5378,Westside Clinic,1003,Blue Cross,25088.00413,Emergency,9/7/2022,Penicillin,Abnormal,18
+James Rios,50,Female,A+,6185,Asthma,10/10/2022,Jennifer Jones,2717,Northern Health,1004,Medicare,1311.408947,Urgent,10/23/2022,Ibuprofen,Normal,13
+James Robinson,26,Female,A+,6187,Arthritis,3/15/2021,David Smith,1628,Lakeview Community Hospital,1005,UnitedHealthcare,1395.7505346637547,Outpatient,3/15/2021,Aspirin,Abnormal,0
+James Valdez,68,Male,AB-,6222,Hypertension,9/22/2021,Christopher Smith,1247,Northern Health,1004,UnitedHealthcare,7736.86851268291,Outpatient,9/22/2021,Penicillin,Inconclusive,0
+James Vance,46,Male,O-,6223,Hypertension,8/31/2019,Michael Johnson,4611,Northern Health,1004,Medicare,23537.74134,Urgent,9/18/2019,Paracetamol,Normal,18
+James Williams,26,Male,A-,6242,Hypertension,1/10/2023,James Johnson,2377,Westside Clinic,1003,Medicare,40227.20719,Elective,1/26/2023,Aspirin,Normal,16
+James Woods,52,Male,AB-,6250,Cancer,11/5/2020,Daniel Smith,1447,Mercy Medical Center,1002,Medicare,27127.9235,Emergency,11/15/2020,Ibuprofen,Abnormal,10
+Jamie Daniel,28,Female,B+,6263,Arthritis,6/7/2020,Michael Johnson,4611,Northern Health,1004,Blue Cross,723.2629728659969,Outpatient,6/7/2020,Penicillin,Normal,0
+Jane Baker,32,Female,O-,6322,Asthma,6/28/2020,William Miller,6554,Westside Clinic,1003,UnitedHealthcare,3442.1242902966587,Outpatient,6/28/2020,Lipitor,Normal,0
+Janet Morgan,84,Male,A-,6336,Hypertension,6/23/2019,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Aetna,1471.9016163705653,Outpatient,6/23/2019,Paracetamol,Normal,0
+Jared Gillespie,85,Female,O+,6361,Hypertension,3/15/2022,Matthew Smith,4372,Northern Health,1004,Cigna,3713.92627,Elective,3/25/2022,Aspirin,Normal,10
+Jasmine Charles,82,Female,O+,6387,Hypertension,1/13/2024,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Medicare,35047.34477,Elective,1/28/2024,Aspirin,Abnormal,15
+Jason Bartlett ,23,Male,AB-,6419,Arthritis,3/5/2021,Michael Williams,4721,Westside Clinic,1003,UnitedHealthcare,18111.87253,Elective,3/15/2021,Aspirin,Normal,10
+Jason Fowler,20,Female,A+,6446,Cancer,5/14/2019,Michael Davis,4553,Lakeview Community Hospital,1005,Blue Cross,6866.620379,Emergency,5/18/2019,Paracetamol,Normal,4
+Jason Rollins,74,Female,AB+,6509,Asthma,7/19/2023,James Smith,2436,Lakeview Community Hospital,1005,Cigna,16752.51838,Emergency,8/14/2023,Penicillin,Normal,26
+Jean Sims,18,Female,A-,6556,Arthritis,3/23/2024,Lisa Smith,4064,City General Hospital,1001,Aetna,41901.29596,Elective,4/16/2024,Lipitor,Normal,24
+Jeanette Solis,32,Male,O-,6563,Hypertension,2/16/2022,Christopher Smith,1247,Northern Health,1004,UnitedHealthcare,8008.794083,Urgent,3/2/2022,Paracetamol,Abnormal,14
+Jeffery Johnson,42,Female,O+,6594,Obesity,9/26/2023,William Johnson,6543,City General Hospital,1001,Cigna,6628.692009366988,Outpatient,9/26/2023,Ibuprofen,Abnormal,0
+Jeffrey Hernandez,35,Female,O-,6666,Obesity,10/22/2022,Jennifer Jones,2717,Northern Health,1004,Aetna,4714.818162,Urgent,11/4/2022,Ibuprofen,Normal,13
+Jenna Ramirez,42,Female,O+,6738,Asthma,4/6/2022,Christopher Davis,1154,Northern Health,1004,Medicare,705.7938126547568,Outpatient,4/6/2022,Aspirin,Normal,0
+Jennifer Bennett,48,Male,A-,6756,Obesity,9/5/2021,David Johnson,1569,City General Hospital,1001,Medicare,29923.97578,Emergency,9/30/2021,Paracetamol,Normal,25
+Jennifer Brown,25,Female,AB+,6770,Cancer,9/23/2023,Christopher Brown,1133,Westside Clinic,1003,Cigna,3778.69083068784,Outpatient,9/23/2023,Ibuprofen,Abnormal,0
+Jennifer Callahan,47,Female,O+,6774,Arthritis,8/8/2023,Mary Smith,4288,Westside Clinic,1003,UnitedHealthcare,44534.34528,Emergency,9/4/2023,Ibuprofen,Inconclusive,27
+Jennifer Cohen,52,Male,AB+,6785,Asthma,3/30/2022,Anthony Smith,497,Mercy Medical Center,1002,Medicare,43826.99022,Urgent,4/1/2022,Penicillin,Abnormal,2
+Jennifer Ford,25,Male,O+,6818,Obesity,9/21/2020,Christopher Williams,1267,Northern Health,1004,Aetna,4682.044610775266,Outpatient,9/21/2020,Aspirin,Abnormal,0
+Jennifer Glass,34,Female,AB+,6823,Cancer,5/14/2023,Christopher Williams,1267,Northern Health,1004,Blue Cross,41577.51544,Emergency,5/31/2023,Lipitor,Inconclusive,17
+Jennifer Horne,37,Male,A-,6849,Diabetes,5/11/2023,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Medicare,7346.368141106557,Outpatient,5/11/2023,Aspirin,Inconclusive,0
+Jennifer Mora,79,Female,B+,6909,Arthritis,6/29/2020,William Johnson,6543,City General Hospital,1001,Blue Cross,47582.42729,Urgent,7/24/2020,Lipitor,Normal,25
+Jennifer Pierce,76,Female,A+,6928,Asthma,1/5/2021,Matthew Smith,4372,Northern Health,1004,UnitedHealthcare,44626.804,Urgent,1/13/2021,Paracetamol,Normal,8
+Jennifer Tanner,25,Female,O+,6966,Arthritis,9/17/2020,Christopher Smith,1247,Northern Health,1004,Aetna,18721.13734,Emergency,9/29/2020,Paracetamol,Abnormal,12
+Jeremy Nelson,74,Male,A-,7049,Cancer,6/13/2023,Christopher Williams,1267,Northern Health,1004,Aetna,3085.786288142373,Outpatient,6/13/2023,Penicillin,Normal,0
+Jerome Berger,31,Female,A-,7068,Asthma,11/13/2023,John Jones,3023,Northern Health,1004,Blue Cross,33888.25116,Urgent,11/16/2023,Lipitor,Normal,3
+Jesse Richardson,33,Male,A+,7121,Asthma,12/17/2022,David Johnson,1569,City General Hospital,1001,UnitedHealthcare,40241.48168,Urgent,1/9/2023,Ibuprofen,Abnormal,23
+Jessica Austin,75,Female,B+,7136,Arthritis,11/24/2022,Robert Smith,5424,Lakeview Community Hospital,1005,Medicare,8513.613422,Urgent,11/26/2022,Ibuprofen,Normal,2
+Jessica Castro,58,Female,AB-,7150,Asthma,1/9/2022,Jennifer Hernandez,2707,Northern Health,1004,UnitedHealthcare,36669.39849,Emergency,1/16/2022,Paracetamol,Inconclusive,7
+Jessica Crosby,78,Male,B+,7155,Asthma,9/26/2020,Robert Smith,5424,Lakeview Community Hospital,1005,UnitedHealthcare,27499.56992,Emergency,10/10/2020,Lipitor,Abnormal,14
+Jessica Pace,39,Female,AB+,7240,Diabetes,4/21/2022,Jessica Johnson,2864,Westside Clinic,1003,Medicare,4048.085152529606,Outpatient,4/21/2022,Penicillin,Abnormal,0
+Jessica Perry,69,Female,O-,7244,Asthma,3/20/2021,Michael Johnson,4611,Northern Health,1004,Medicare,4823.633161834435,Outpatient,3/20/2021,Ibuprofen,Abnormal,0
+Jessica Rodriguez,30,Female,B+,7256,Obesity,5/11/2021,Jennifer Hernandez,2707,Northern Health,1004,Cigna,10384.51191,Urgent,5/23/2021,Penicillin,Abnormal,12
+Jessica Suarez Dds,79,Male,AB-,7269,Asthma,11/28/2021,Michael Davis,4553,Lakeview Community Hospital,1005,Aetna,49496.81677,Elective,12/2/2021,Paracetamol,Abnormal,4
+Jessica Tran,19,Male,A+,7276,Arthritis,10/7/2022,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Cigna,10978.76932,Urgent,10/21/2022,Paracetamol,Inconclusive,14
+Jimmy Robinson,63,Male,B+,7369,Asthma,3/25/2023,John Smith,3076,Westside Clinic,1003,Aetna,25565.76615,Emergency,4/3/2023,Paracetamol,Normal,9
+Joann Sandoval,77,Male,B+,7386,Arthritis,3/19/2024,Richard Smith,5283,City General Hospital,1001,UnitedHealthcare,23137.64941,Urgent,4/9/2024,Aspirin,Abnormal,21
+Joanna Mack ,30,Female,A+,7391,Cancer,8/5/2023,Daniel Smith,1447,Mercy Medical Center,1002,UnitedHealthcare,3870.2797087821473,Outpatient,8/5/2023,Paracetamol,Inconclusive,0
+John Castro,22,Female,O-,7487,Asthma,9/3/2023,Lisa Smith,4064,City General Hospital,1001,Aetna,12599.88728,Emergency,10/3/2023,Lipitor,Inconclusive,30
+John Collins,62,Male,B+,7492,Hypertension,9/26/2021,James Brown,2325,Lakeview Community Hospital,1005,Aetna,6695.180928,Emergency,9/28/2021,Penicillin,Abnormal,2
+John Donaldson,61,Male,AB-,7500,Obesity,6/10/2022,Michael Williams,4721,Westside Clinic,1003,Aetna,293.8531975103113,Outpatient,6/10/2022,Aspirin,Normal,0
+John Kirby,45,Female,A-,7558,Diabetes,8/9/2023,Jennifer Johnson,2715,Westside Clinic,1003,Medicare,46481.4523,Urgent,9/8/2023,Aspirin,Normal,30
+John Schultz,60,Male,A+,7636,Asthma,9/11/2020,Robert Johnson,5378,Westside Clinic,1003,UnitedHealthcare,5743.516208718433,Outpatient,9/11/2020,Paracetamol,Abnormal,0
+John Waters,82,Female,AB+,7678,Arthritis,12/5/2020,Michael Smith,4693,Northern Health,1004,Cigna,2184.838703666823,Outpatient,12/5/2020,Ibuprofen,Inconclusive,0
+John Yang,45,Female,O-,7699,Obesity,6/7/2020,William Johnson,6543,City General Hospital,1001,Cigna,39812.66199,Emergency,7/2/2020,Aspirin,Normal,25
+Jonathan Bryant,35,Male,AB+,7748,Cancer,9/22/2019,Jennifer Johnson,2715,Westside Clinic,1003,Cigna,41677.63933,Elective,10/6/2019,Aspirin,Abnormal,14
+Jonathan Gutierrez,78,Female,B+,7768,Asthma,6/7/2020,Christopher Williams,1267,Northern Health,1004,Aetna,185.08565904545756,Outpatient,6/7/2020,Penicillin,Normal,0
+Jonathan Hancock,21,Male,AB+,7772,Hypertension,12/28/2020,James Johnson,2377,Westside Clinic,1003,Cigna,36349.42992,Emergency,1/14/2021,Penicillin,Inconclusive,17
+Jonathan Leonard,64,Male,AB+,7789,Obesity,12/31/2021,Anthony Smith,497,Mercy Medical Center,1002,Aetna,1959.6325062292449,Outpatient,12/31/2021,Ibuprofen,Normal,0
+Jonathan Moore,58,Female,A+,7797,Hypertension,1/24/2023,Jennifer Smith,2771,Westside Clinic,1003,Aetna,21715.72009,Elective,2/21/2023,Lipitor,Inconclusive,28
+Jose Adams,57,Male,A-,7879,Obesity,7/23/2019,Michael Brown,4532,Mercy Medical Center,1002,Aetna,37437.95642,Urgent,8/10/2019,Aspirin,Abnormal,18
+Joseph Foster,59,Female,O+,7959,Obesity,9/11/2019,Daniel Smith,1447,Mercy Medical Center,1002,Blue Cross,27385.73623,Emergency,9/15/2019,Penicillin,Inconclusive,4
+Joseph Harris,25,Female,O+,7969,Diabetes,6/29/2023,Mary Smith,4288,Westside Clinic,1003,Medicare,46471.84221,Elective,7/2/2023,Lipitor,Abnormal,3
+Joseph Mckee,22,Female,B+,7995,Asthma,8/24/2021,Anthony Smith,497,Mercy Medical Center,1002,UnitedHealthcare,32366.66538,Elective,9/5/2021,Ibuprofen,Inconclusive,12
+Joseph Williams,77,Male,A-,8049,Hypertension,1/31/2020,Christopher Brown,1133,Westside Clinic,1003,Cigna,37595.92337,Emergency,2/21/2020,Lipitor,Abnormal,21
+Joshua Knapp,43,Male,AB-,8114,Hypertension,10/21/2023,Christopher Smith,1247,Northern Health,1004,Cigna,31407.56617,Elective,11/7/2023,Ibuprofen,Abnormal,17
+Joshua Martin,78,Male,AB-,8116,Arthritis,8/19/2022,James Brown,2325,Lakeview Community Hospital,1005,Blue Cross,36713.9328,Urgent,9/9/2022,Paracetamol,Abnormal,21
+Joshua Porter,54,Female,AB-,8141,Arthritis,4/3/2022,Michael Smith,4693,Northern Health,1004,Cigna,41237.22925,Urgent,4/23/2022,Paracetamol,Normal,20
+Joyce Washington,31,Female,AB+,8191,Cancer,7/25/2022,Anthony Smith,497,Mercy Medical Center,1002,UnitedHealthcare,3225.267667256051,Outpatient,7/25/2022,Aspirin,Inconclusive,0
+Juan Larson,23,Female,A-,8203,Obesity,1/27/2020,Mary Smith,4288,Westside Clinic,1003,Medicare,42878.03653,Urgent,2/10/2020,Paracetamol,Abnormal,14
+Julia Keith,58,Female,O-,8245,Asthma,12/9/2022,James Smith,2436,Lakeview Community Hospital,1005,Blue Cross,49741.76823,Emergency,12/27/2022,Paracetamol,Inconclusive,18
+Julie Robinson,39,Female,AB-,8304,Diabetes,1/11/2020,Michael Williams,4721,Westside Clinic,1003,Cigna,609.2389491095242,Outpatient,1/11/2020,Ibuprofen,Normal,0
+Julie Wilson,18,Male,AB+,8318,Cancer,4/29/2020,Christopher Davis,1154,Northern Health,1004,Blue Cross,20469.51156,Urgent,5/28/2020,Aspirin,Normal,29
+Justin Sampson,48,Male,A-,8391,Hypertension,9/20/2021,Robert Smith,5424,Lakeview Community Hospital,1005,Aetna,32079.17846,Emergency,10/9/2021,Lipitor,Inconclusive,19
+Kaitlyn Hines,49,Male,AB+,8416,Diabetes,7/27/2022,David Smith,1628,Lakeview Community Hospital,1005,UnitedHealthcare,12518.27783,Urgent,7/29/2022,Penicillin,Normal,2
+Kara Jones,63,Female,A+,8430,Diabetes,8/12/2023,Jessica Johnson,2864,Westside Clinic,1003,Cigna,4527.355457102496,Outpatient,8/12/2023,Lipitor,Normal,0
+Katherine Rodriguez,42,Female,AB+,8598,Asthma,7/13/2020,Jennifer Smith,2771,Westside Clinic,1003,Aetna,21123.39236,Emergency,8/1/2020,Aspirin,Normal,19
+Kathryn Patel,40,Male,AB-,8667,Cancer,4/14/2022,Michael Davis,4553,Lakeview Community Hospital,1005,Cigna,14914.44587,Elective,4/25/2022,Ibuprofen,Abnormal,11
+Kathryn Wheeler,20,Female,A+,8674,Diabetes,2/2/2021,Christopher Davis,1154,Northern Health,1004,Cigna,2388.903158624163,Outpatient,2/2/2021,Lipitor,Abnormal,0
+Keith Johnson,25,Female,AB+,8790,Diabetes,6/4/2023,Christopher Smith,1247,Northern Health,1004,Cigna,13406.66339,Elective,6/13/2023,Ibuprofen,Abnormal,9
+Kelly Davies,69,Female,A+,8847,Diabetes,7/22/2019,David Williams,1655,Lakeview Community Hospital,1005,Aetna,5847.8620438501575,Outpatient,7/22/2019,Paracetamol,Normal,0
+Kelly Harris,77,Female,O-,8868,Hypertension,4/21/2024,Anthony Smith,497,Mercy Medical Center,1002,Medicare,4855.738661312858,Outpatient,4/21/2024,Ibuprofen,Normal,0
+Kelly Wilson,44,Female,A+,8908,Arthritis,7/20/2022,John Smith,3076,Westside Clinic,1003,Medicare,42269.12549,Elective,7/22/2022,Penicillin,Normal,2
+Kenneth Curtis,75,Male,B+,8945,Cancer,9/4/2021,Christopher Smith,1247,Northern Health,1004,Medicare,7225.84983,Emergency,9/21/2021,Lipitor,Inconclusive,17
+Kenneth David,49,Male,B+,8947,Cancer,7/20/2020,Lisa Smith,4064,City General Hospital,1001,Cigna,2237.5145064489807,Outpatient,7/20/2020,Penicillin,Abnormal,0
+Kenneth Martin,69,Female,A+,8970,Asthma,2/7/2022,Eric Johnson,1983,Lakeview Community Hospital,1005,Aetna,3331.34948,Elective,2/10/2022,Penicillin,Inconclusive,3
+Kenneth Paul,62,Male,A-,8976,Asthma,9/15/2019,John Jones,3023,Northern Health,1004,Medicare,20527.34212,Emergency,10/3/2019,Aspirin,Abnormal,18
+Kevin Jones,73,Male,AB-,9069,Diabetes,6/22/2023,Christopher Brown,1133,Westside Clinic,1003,UnitedHealthcare,1650.302137074596,Outpatient,6/22/2023,Aspirin,Abnormal,0
+Kevin Kelly ,56,Male,O-,9070,Obesity,4/7/2022,David Johnson,1569,City General Hospital,1001,Aetna,21513.77247,Urgent,4/16/2022,Lipitor,Abnormal,9
+Kevin Lee,69,Female,O-,9074,Cancer,7/5/2020,Eric Johnson,1983,Lakeview Community Hospital,1005,Blue Cross,2457.0054819767333,Outpatient,7/5/2020,Lipitor,Normal,0
+Kevin Pena,65,Male,B-,9097,Obesity,10/3/2022,Robert Smith,5424,Lakeview Community Hospital,1005,Cigna,4182.2978785368505,Outpatient,10/3/2022,Aspirin,Normal,0
+Kevin Williams,67,Male,A+,9126,Cancer,9/15/2020,John Smith,3076,Westside Clinic,1003,Medicare,41981.28816,Elective,9/28/2020,Lipitor,Abnormal,13
+Kimberly Juarez,64,Male,B-,9199,Obesity,5/22/2020,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Medicare,3310.8987054039626,Outpatient,5/22/2020,Paracetamol,Abnormal,0
+Kimberly Montes,21,Female,AB+,9215,Cancer,9/5/2023,James Smith,2436,Lakeview Community Hospital,1005,Blue Cross,25557.73693,Elective,9/30/2023,Paracetamol,Inconclusive,25
+Kimberly Stephens,38,Male,AB+,9256,Obesity,9/7/2022,Matthew Smith,4372,Northern Health,1004,Medicare,8950.55474,Urgent,9/20/2022,Ibuprofen,Inconclusive,13
+Kristen Copeland,80,Male,B+,9284,Diabetes,7/12/2023,Jennifer Smith,2771,Westside Clinic,1003,Medicare,4543.004708,Emergency,7/26/2023,Aspirin,Normal,14
+Kyle Bennett,22,Male,O+,9388,Hypertension,9/9/2023,John Smith,3076,Westside Clinic,1003,UnitedHealthcare,28051.49948,Urgent,9/23/2023,Ibuprofen,Abnormal,14
+Kyle Thompson,68,Female,A-,9426,Asthma,7/2/2021,Daniel Smith,1447,Mercy Medical Center,1002,Medicare,19551.24623,Elective,7/9/2021,Penicillin,Inconclusive,7
+Larry Trevino,45,Female,AB+,9475,Asthma,7/22/2021,David Smith,1628,Lakeview Community Hospital,1005,Medicare,22723.55485,Elective,8/4/2021,Aspirin,Normal,13
+Laura Cobb,81,Male,A-,9503,Asthma,5/6/2021,Christopher Smith,1247,Northern Health,1004,Medicare,1017.5653776296642,Outpatient,5/6/2021,Penicillin,Inconclusive,0
+Laura Goodwin,62,Female,O+,9516,Cancer,5/19/2019,Michael Johnson,4611,Northern Health,1004,Blue Cross,10340.20399,Elective,6/7/2019,Penicillin,Abnormal,19
+Laura Mclean,33,Female,O+,9540,Obesity,1/12/2022,Jessica Johnson,2864,Westside Clinic,1003,Medicare,1666.5632717892652,Outpatient,1/12/2022,Penicillin,Normal,0
+Laura Smith,40,Male,A-,9569,Diabetes,11/4/2021,Daniel Smith,1447,Mercy Medical Center,1002,Medicare,8485.849488,Emergency,11/7/2021,Penicillin,Abnormal,3
+Lauren Acosta,70,Female,AB-,9584,Arthritis,12/24/2020,Michael Brown,4532,Mercy Medical Center,1002,Blue Cross,11271.93146,Emergency,1/13/2021,Lipitor,Abnormal,20
+Lauren White,84,Female,O+,9626,Arthritis,7/19/2022,Christopher Brown,1133,Westside Clinic,1003,Medicare,32984.53436,Urgent,8/3/2022,Paracetamol,Normal,15
+Laurie Williams,39,Male,B+,9645,Obesity,11/23/2022,James Smith,2436,Lakeview Community Hospital,1005,UnitedHealthcare,13830.58284,Urgent,12/2/2022,Ibuprofen,Inconclusive,9
+Lawrence Bridges,55,Male,O-,9649,Arthritis,6/21/2023,Christopher Smith,1247,Northern Health,1004,Blue Cross,23268.581,Urgent,7/18/2023,Lipitor,Normal,27
+Lawrence Walter ,53,Female,A-,9660,Hypertension,12/25/2020,Jessica Johnson,2864,Westside Clinic,1003,Medicare,2132.491491212121,Outpatient,12/25/2020,Paracetamol,Abnormal,0
+Leah Martinez,84,Female,O-,9670,Hypertension,8/8/2023,Matthew Smith,4372,Northern Health,1004,Cigna,34961.90671,Emergency,9/1/2023,Aspirin,Normal,24
+Leah Payne,75,Male,AB+,9672,Diabetes,11/15/2022,Eric Johnson,1983,Lakeview Community Hospital,1005,Medicare,31870.51316,Urgent,11/26/2022,Aspirin,Abnormal,11
+Lee Gregory,79,Male,AB-,9685,Asthma,7/25/2023,Michael Williams,4721,Westside Clinic,1003,Cigna,36387.40476,Elective,8/17/2023,Aspirin,Abnormal,23
+Leonard Greer,63,Male,O-,9691,Asthma,4/22/2021,David Williams,1655,Lakeview Community Hospital,1005,Blue Cross,46211.99678,Emergency,5/12/2021,Ibuprofen,Inconclusive,20
+Linda Hamilton,56,Male,O+,9757,Arthritis,9/20/2023,John Smith,3076,Westside Clinic,1003,UnitedHealthcare,8421.915385,Emergency,9/25/2023,Paracetamol,Inconclusive,5
+Linda Roy,52,Male,O-,9783,Diabetes,8/24/2019,John Johnson,3022,Lakeview Community Hospital,1005,Blue Cross,45379.63366,Urgent,9/23/2019,Ibuprofen,Inconclusive,30
+Lindsay Fischer,58,Female,AB+,9799,Cancer,10/25/2023,Michael Johnson,4611,Northern Health,1004,Medicare,6175.052344,Emergency,11/11/2023,Penicillin,Normal,17
+Lindsey Blair,55,Male,A-,9813,Cancer,11/12/2022,David Jones,1570,Mercy Medical Center,1002,Cigna,3886.672189803699,Outpatient,11/12/2022,Penicillin,Inconclusive,0
+Lisa Booker,62,Female,O+,9850,Arthritis,12/2/2019,Robert Johnson,5378,Westside Clinic,1003,UnitedHealthcare,35057.11283,Emergency,12/9/2019,Aspirin,Inconclusive,7
+Lisa Dean,69,Male,B+,9868,Hypertension,7/26/2020,Jennifer Jones,2717,Northern Health,1004,Medicare,23061.34616,Urgent,8/8/2020,Paracetamol,Abnormal,13
+Lisa Fisher,36,Female,A-,9874,Diabetes,10/16/2021,Jennifer Jones,2717,Northern Health,1004,Aetna,8797.409413,Elective,11/8/2021,Aspirin,Inconclusive,23
+Lisa Johnson,36,Female,A+,9913,Obesity,1/31/2023,Daniel Smith,1447,Mercy Medical Center,1002,Aetna,22019.95349,Elective,2/12/2023,Ibuprofen,Normal,12
+Logan Griffin Jr.,60,Female,B-,10000,Hypertension,2/14/2023,David Williams,1655,Lakeview Community Hospital,1005,Medicare,1499.436860338859,Outpatient,2/14/2023,Aspirin,Abnormal,0
+Lori Harrison,57,Female,A-,10032,Diabetes,10/3/2023,Christopher Brown,1133,Westside Clinic,1003,UnitedHealthcare,2846.744402053819,Outpatient,10/3/2023,Ibuprofen,Abnormal,0
+Luis Smith,26,Male,B-,10103,Obesity,5/4/2023,Jennifer Johnson,2715,Westside Clinic,1003,Blue Cross,26040.24536,Elective,5/6/2023,Lipitor,Abnormal,2
+Luis Stewart,35,Male,A-,10104,Hypertension,8/28/2021,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Cigna,4636.877458932301,Outpatient,8/28/2021,Paracetamol,Normal,0
+Madeline Taylor,25,Female,O+,10140,Hypertension,6/25/2020,Michael Davis,4553,Lakeview Community Hospital,1005,Blue Cross,16682.21092,Emergency,7/15/2020,Ibuprofen,Normal,20
+Manuel Williams,79,Male,AB-,10186,Arthritis,4/30/2022,Jessica Smith,2900,Northern Health,1004,Aetna,34307.44024,Emergency,5/5/2022,Ibuprofen,Normal,5
+Margaret Harris,27,Female,B+,10225,Arthritis,10/18/2022,Christopher Brown,1133,Westside Clinic,1003,Cigna,3533.6464875860133,Outpatient,10/18/2022,Lipitor,Normal,0
+Margaret Rich,82,Female,B+,10236,Cancer,6/25/2019,Michael Brown,4532,Mercy Medical Center,1002,Cigna,3162.1831026778323,Outpatient,6/25/2019,Paracetamol,Inconclusive,0
+Maria Mcknight,26,Male,A+,10270,Asthma,11/29/2021,Jessica Smith,2900,Northern Health,1004,Cigna,5111.961141365015,Outpatient,11/29/2021,Paracetamol,Abnormal,0
+Marisa Kim,41,Male,AB+,10330,Diabetes,11/30/2019,Lisa Smith,4064,City General Hospital,1001,Blue Cross,6745.010523,Urgent,12/22/2019,Aspirin,Normal,22
+Mark Hubbard Jr.,84,Female,O-,10395,Cancer,10/28/2019,Richard Smith,5283,City General Hospital,1001,Aetna,40701.75936,Emergency,11/22/2019,Aspirin,Normal,25
+Mark Hunter,39,Male,O+,10398,Asthma,9/28/2020,Michael Johnson,4611,Northern Health,1004,UnitedHealthcare,15563.56602,Urgent,10/5/2020,Paracetamol,Inconclusive,7
+Mark Jones,74,Male,A+,10408,Obesity,4/10/2024,David Jones,1570,Mercy Medical Center,1002,Aetna,3160.121515028838,Outpatient,4/10/2024,Penicillin,Normal,0
+Mark Lowery,24,Male,B+,10416,Asthma,9/9/2019,Michael Smith,4693,Northern Health,1004,Cigna,37672.4924,Urgent,9/17/2019,Penicillin,Normal,8
+Mark Ruiz,52,Male,A-,10447,Asthma,10/27/2021,John Smith,3076,Westside Clinic,1003,UnitedHealthcare,4577.72988597892,Outpatient,10/27/2021,Aspirin,Abnormal,0
+Mark Turner,21,Female,AB-,10468,Cancer,1/9/2023,Robert Johnson,5378,Westside Clinic,1003,Medicare,1600.0449802539108,Outpatient,1/9/2023,Ibuprofen,Normal,0
+Mary Burch,77,Female,A-,10516,Diabetes,11/9/2019,Jessica Johnson,2864,Westside Clinic,1003,UnitedHealthcare,23450.70912,Elective,12/8/2019,Lipitor,Normal,29
+Mary Cobb,77,Male,O-,10521,Obesity,2/16/2020,Andrew Williams,366,Mercy Medical Center,1002,Blue Cross,3768.289791974101,Outpatient,2/16/2020,Lipitor,Abnormal,0
+Mary Richardson,30,Male,O-,10592,Diabetes,6/17/2021,Michael Smith,4693,Northern Health,1004,Cigna,26022.86345,Emergency,7/7/2021,Aspirin,Inconclusive,20
+Matthew Allen,67,Female,A+,10634,Diabetes,1/16/2020,Mary Smith,4288,Westside Clinic,1003,Medicare,33643.8825,Emergency,1/20/2020,Penicillin,Abnormal,4
+Matthew Burke,24,Male,B-,10649,Diabetes,2/20/2021,Michael Smith,4693,Northern Health,1004,Cigna,27061.47031,Elective,3/4/2021,Lipitor,Inconclusive,12
+Matthew Carter,70,Male,O-,10653,Diabetes,9/19/2023,Lisa Smith,4064,City General Hospital,1001,UnitedHealthcare,47659.17126,Elective,10/10/2023,Aspirin,Inconclusive,21
+Matthew Golden,68,Male,O+,10676,Cancer,1/2/2022,David Williams,1655,Lakeview Community Hospital,1005,Cigna,8635.207208,Emergency,1/17/2022,Paracetamol,Abnormal,15
+Matthew Norman,76,Female,B-,10745,Hypertension,1/19/2023,Michael Williams,4721,Westside Clinic,1003,Medicare,3409.6752160713004,Outpatient,1/19/2023,Paracetamol,Normal,0
+Matthew Russell,24,Male,AB+,10765,Hypertension,12/11/2019,Michael Johnson,4611,Northern Health,1004,Cigna,2389.8578798214694,Outpatient,12/11/2019,Penicillin,Normal,0
+Matthew Scott,29,Female,AB+,10770,Diabetes,8/25/2022,Christopher Williams,1267,Northern Health,1004,Aetna,6988.993922429277,Outpatient,8/25/2022,Lipitor,Abnormal,0
+Matthew Torres,57,Male,B-,10783,Arthritis,1/10/2022,Michael Johnson,4611,Northern Health,1004,Cigna,40252.87015,Elective,1/24/2022,Lipitor,Normal,14
+Megan Gutierrez,82,Female,B+,10849,Arthritis,6/17/2023,Eric Johnson,1983,Lakeview Community Hospital,1005,Blue Cross,34124.35923,Elective,6/26/2023,Ibuprofen,Normal,9
+Melinda Mendez,71,Female,O-,10923,Arthritis,7/19/2020,John Smith,3076,Westside Clinic,1003,UnitedHealthcare,40783.17741,Elective,7/21/2020,Paracetamol,Abnormal,2
+Melinda Ruiz,28,Male,AB+,10930,Obesity,9/9/2019,John Johnson,3022,Lakeview Community Hospital,1005,Medicare,34934.29798,Emergency,10/9/2019,Paracetamol,Inconclusive,30
+Melissa Baxter,56,Female,AB-,10938,Hypertension,6/12/2023,John Smith,3076,Westside Clinic,1003,UnitedHealthcare,33623.64552,Emergency,6/25/2023,Ibuprofen,Normal,13
+Melissa Leach,55,Male,O+,10997,Cancer,5/19/2023,Michael Johnson,4611,Northern Health,1004,UnitedHealthcare,17218.91313,Emergency,6/9/2023,Lipitor,Normal,21
+Melissa Rios,67,Male,AB+,11030,Arthritis,9/10/2022,Michael Williams,4721,Westside Clinic,1003,Blue Cross,1889.809953,Emergency,10/5/2022,Aspirin,Normal,25
+Melissa Schultz,55,Male,A-,11040,Asthma,7/15/2020,Robert Johnson,5378,Westside Clinic,1003,Aetna,37986.07901,Urgent,7/26/2020,Paracetamol,Inconclusive,11
+Melissa Scott,52,Female,O-,11041,Obesity,4/5/2020,Michael Brown,4532,Mercy Medical Center,1002,UnitedHealthcare,20084.22868,Emergency,5/3/2020,Paracetamol,Inconclusive,28
+Melvin Hanna,64,Male,A-,11065,Obesity,6/2/2023,Matthew Smith,4372,Northern Health,1004,Blue Cross,7069.387522086708,Outpatient,6/2/2023,Paracetamol,Abnormal,0
+Michael Berg,54,Female,AB+,11111,Hypertension,3/10/2024,Michael Smith,4693,Northern Health,1004,Blue Cross,3722.2968508962754,Outpatient,3/10/2024,Ibuprofen,Abnormal,0
+Michael Gonzalez,38,Female,B-,11214,Cancer,4/2/2022,John Johnson,3022,Lakeview Community Hospital,1005,Aetna,30317.01597,Elective,4/13/2022,Lipitor,Abnormal,11
+Michael Guerrero,42,Female,O-,11224,Hypertension,1/23/2021,Jennifer Smith,2771,Westside Clinic,1003,Medicare,32598.48216,Emergency,2/1/2021,Lipitor,Normal,9
+Michael Harris,72,Male,AB-,11229,Diabetes,8/9/2023,Michael Davis,4553,Lakeview Community Hospital,1005,Cigna,1252.024051511226,Outpatient,8/9/2023,Ibuprofen,Abnormal,0
+Michael Merritt,81,Female,AB-,11317,Obesity,1/26/2020,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Medicare,3446.2931988763003,Outpatient,1/26/2020,Penicillin,Normal,0
+Michael Robinson,25,Male,A-,11378,Diabetes,2/3/2023,Michael Smith,4693,Northern Health,1004,Blue Cross,18002.06929,Emergency,2/16/2023,Paracetamol,Inconclusive,13
+Michael Rodgers,37,Female,O-,11381,Asthma,2/28/2021,James Brown,2325,Lakeview Community Hospital,1005,UnitedHealthcare,23085.8139,Emergency,3/30/2021,Paracetamol,Normal,30
+Michael Wade,48,Female,AB-,11442,Hypertension,8/28/2022,Michael Smith,4693,Northern Health,1004,Aetna,39907.34994,Urgent,9/8/2022,Paracetamol,Inconclusive,11
+Michaela Collins,85,Female,O+,11482,Diabetes,9/20/2019,Jennifer Johnson,2715,Westside Clinic,1003,Cigna,7372.177291,Urgent,10/7/2019,Aspirin,Abnormal,17
+Michelle Allison,62,Male,O-,11520,Hypertension,3/23/2021,Michael Smith,4693,Northern Health,1004,UnitedHealthcare,2841.812642575944,Outpatient,3/23/2021,Paracetamol,Abnormal,0
+Michelle Ferguson,45,Female,A-,11537,Cancer,12/27/2021,John Smith,3076,Westside Clinic,1003,UnitedHealthcare,39150.45397,Emergency,1/17/2022,Aspirin,Inconclusive,21
+Michelle Walker,67,Female,AB+,11612,Asthma,2/6/2023,Robert Smith,5424,Lakeview Community Hospital,1005,UnitedHealthcare,24929.51979,Urgent,2/25/2023,Penicillin,Abnormal,19
+Mike Cobb,80,Female,O+,11637,Diabetes,8/11/2020,Christopher Brown,1133,Westside Clinic,1003,Aetna,9381.077836,Urgent,8/16/2020,Aspirin,Abnormal,5
+Miss Jamie Smith ,64,Female,B-,11667,Hypertension,10/31/2022,Robert Johnson,5378,Westside Clinic,1003,Aetna,38665.59799,Emergency,11/28/2022,Aspirin,Abnormal,28
+Miss Olivia Petty ,66,Male,AB+,11670,Diabetes,6/27/2020,Richard Smith,5283,City General Hospital,1001,Aetna,31212.56827,Emergency,6/29/2020,Penicillin,Normal,2
+Misty Jones,76,Female,B+,11681,Hypertension,7/8/2023,James Smith,2436,Lakeview Community Hospital,1005,UnitedHealthcare,24433.91007,Urgent,7/31/2023,Ibuprofen,Abnormal,23
+Mitchell Hernandez,18,Male,AB-,11693,Diabetes,7/10/2019,David Johnson,1569,City General Hospital,1001,Aetna,18496.19226,Elective,7/22/2019,Penicillin,Inconclusive,12
+Mitchell Holden,57,Male,O-,11694,Diabetes,3/28/2024,Michael Johnson,4611,Northern Health,1004,UnitedHealthcare,4761.014959,Urgent,4/3/2024,Paracetamol,Abnormal,6
+Mitchell Miller,43,Male,A+,11699,Arthritis,8/31/2021,John Smith,3076,Westside Clinic,1003,Medicare,1594.656196,Urgent,9/16/2021,Paracetamol,Inconclusive,16
+Monica George,60,Male,O+,11730,Diabetes,6/17/2023,Robert Smith,5424,Lakeview Community Hospital,1005,Medicare,28669.9649,Urgent,7/5/2023,Aspirin,Normal,18
+Monica Rodriguez,42,Male,A+,11741,Obesity,3/1/2023,Michael Brown,4532,Mercy Medical Center,1002,Aetna,305.33354,Elective,3/10/2023,Ibuprofen,Abnormal,9
+Monique Higgins,66,Male,O+,11755,Hypertension,11/6/2020,Jennifer Johnson,2715,Westside Clinic,1003,Cigna,30896.7317,Urgent,11/29/2020,Penicillin,Inconclusive,23
+Mrs. Samantha Guerrero,60,Male,AB+,11855,Hypertension,8/1/2021,Mary Smith,4288,Westside Clinic,1003,Aetna,44611.4566,Emergency,8/3/2021,Aspirin,Abnormal,2
+Mrs. Stacey Garcia ,25,Female,O+,11859,Diabetes,3/29/2021,William Miller,6554,Westside Clinic,1003,Medicare,25686.07212,Elective,4/9/2021,Lipitor,Normal,11
+Nancy Tyler,36,Male,O+,11917,Hypertension,11/25/2023,John Jones,3023,Northern Health,1004,Aetna,17054.74327,Elective,11/29/2023,Penicillin,Normal,4
+Nancy Whitehead,22,Male,A+,11918,Arthritis,12/15/2019,Eric Johnson,1983,Lakeview Community Hospital,1005,Aetna,48582.64032,Urgent,12/16/2019,Paracetamol,Abnormal,1
+Natalie Johnson,42,Male,B+,11935,Obesity,5/9/2021,James Smith,2436,Lakeview Community Hospital,1005,Cigna,29968.44435,Emergency,6/4/2021,Aspirin,Inconclusive,26
+Natalie Williams,60,Female,AB-,11953,Arthritis,9/27/2020,David Johnson,1569,City General Hospital,1001,Medicare,20299.32723,Elective,9/28/2020,Paracetamol,Abnormal,1
+Nathan Adams,24,Female,B-,11969,Obesity,2/21/2022,Jessica Smith,2900,Northern Health,1004,Medicare,8639.071463,Emergency,3/3/2022,Lipitor,Abnormal,10
+Nathaniel Macdonald,37,Female,A+,12018,Arthritis,5/31/2020,Jennifer Hernandez,2707,Northern Health,1004,Medicare,1350.3561384724644,Outpatient,5/31/2020,Lipitor,Normal,0
+Nicholas Hunt,26,Male,O-,12053,Diabetes,10/9/2021,Christopher Brown,1133,Westside Clinic,1003,Blue Cross,37920.32291,Emergency,10/29/2021,Lipitor,Normal,20
+Nicole Wells,85,Female,AB-,12196,Cancer,2/4/2020,Michael Johnson,4611,Northern Health,1004,UnitedHealthcare,44537.27164,Elective,2/5/2020,Paracetamol,Normal,1
+Nicole Wood,57,Male,AB-,12201,Hypertension,1/29/2023,William Johnson,6543,City General Hospital,1001,UnitedHealthcare,46824.6036,Elective,2/26/2023,Aspirin,Inconclusive,28
+Olivia Davis,67,Female,AB-,12223,Hypertension,9/27/2019,Christopher Williams,1267,Northern Health,1004,UnitedHealthcare,31211.20051,Elective,10/14/2019,Penicillin,Normal,17
+Olivia Flores,65,Female,A-,12225,Diabetes,5/17/2021,Jessica Smith,2900,Northern Health,1004,Cigna,24023.76224,Elective,6/6/2021,Paracetamol,Inconclusive,20
+Paige Maldonado Dds,22,Male,AB+,12246,Arthritis,5/12/2021,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Medicare,18578.5431,Urgent,5/24/2021,Ibuprofen,Inconclusive,12
+Pam Rhodes,82,Female,O+,12254,Arthritis,9/10/2020,David Jones,1570,Mercy Medical Center,1002,Cigna,20691.53542,Elective,9/28/2020,Paracetamol,Inconclusive,18
+Pamela Middleton,18,Female,B-,12284,Arthritis,3/30/2022,Jennifer Johnson,2715,Westside Clinic,1003,UnitedHealthcare,38588.97256,Urgent,4/13/2022,Penicillin,Abnormal,14
+Pamela Smith,70,Male,AB+,12299,Arthritis,8/17/2021,Jennifer Smith,2771,Westside Clinic,1003,UnitedHealthcare,8817.844845,Elective,8/26/2021,Paracetamol,Abnormal,9
+Pamela Sutton,41,Male,O+,12303,Diabetes,1/24/2022,James Smith,2436,Lakeview Community Hospital,1005,Medicare,46603.06551,Emergency,2/9/2022,Paracetamol,Normal,16
+Patricia Holt,70,Female,AB+,12335,Cancer,7/22/2022,Michael Smith,4693,Northern Health,1004,Medicare,3203.9422708692355,Outpatient,7/22/2022,Lipitor,Abnormal,0
+Patrick Jones,53,Female,B+,12399,Obesity,12/23/2021,Andrew Williams,366,Mercy Medical Center,1002,Blue Cross,14875.66949,Elective,12/24/2021,Lipitor,Abnormal,1
+Patrick Logan,21,Female,B-,12402,Hypertension,11/4/2022,Michael Smith,4693,Northern Health,1004,Blue Cross,26579.66156,Elective,11/8/2022,Ibuprofen,Normal,4
+Patrick Robertson,68,Female,B+,12418,Obesity,3/28/2020,Christopher Smith,1247,Northern Health,1004,Aetna,5750.563299246607,Outpatient,3/28/2020,Lipitor,Abnormal,0
+Patrick Stanley,48,Female,B-,12426,Obesity,3/5/2023,Jennifer Hernandez,2707,Northern Health,1004,Aetna,1403.0274720270202,Outpatient,3/5/2023,Penicillin,Abnormal,0
+Paul Baird,73,Female,O-,12440,Obesity,6/30/2022,Matthew Smith,4372,Northern Health,1004,Blue Cross,1857.9505644568444,Outpatient,6/30/2022,Aspirin,Normal,0
+Paul Henry,46,Female,B-,12464,Asthma,2/10/2023,Michael Williams,4721,Westside Clinic,1003,Cigna,5908.196818,Emergency,2/23/2023,Lipitor,Normal,13
+Paul Hoover,55,Female,A+,12466,Obesity,5/17/2023,Robert Johnson,5378,Westside Clinic,1003,Medicare,3811.533497197691,Outpatient,5/17/2023,Lipitor,Abnormal,0
+Paul Pugh,55,Female,B-,12491,Asthma,3/16/2020,Michael Smith,4693,Northern Health,1004,Aetna,27667.17283,Elective,4/6/2020,Penicillin,Abnormal,21
+Paul Rodriguez,44,Male,AB-,12495,Arthritis,4/28/2023,John Johnson,3022,Lakeview Community Hospital,1005,Aetna,47603.33202,Emergency,5/15/2023,Aspirin,Normal,17
+Paul Thomas,56,Male,AB-,12506,Obesity,9/9/2021,John Smith,3076,Westside Clinic,1003,Medicare,2616.678736893183,Outpatient,9/9/2021,Aspirin,Normal,0
+Peter Whitney,26,Female,B+,12584,Asthma,5/25/2019,Lisa Smith,4064,City General Hospital,1001,UnitedHealthcare,16945.69726,Elective,6/1/2019,Lipitor,Abnormal,7
+Philip Camacho,34,Male,B-,12588,Asthma,8/21/2019,Eric Johnson,1983,Lakeview Community Hospital,1005,Medicare,5531.705280731513,Outpatient,8/21/2019,Lipitor,Inconclusive,0
+Randall Ramsey,41,Female,O+,12717,Arthritis,6/19/2019,Christopher Smith,1247,Northern Health,1004,UnitedHealthcare,16021.23097,Elective,7/16/2019,Aspirin,Normal,27
+Raymond Powell,40,Male,B-,12777,Hypertension,5/23/2019,Jennifer Hernandez,2707,Northern Health,1004,Cigna,22318.73048,Urgent,6/15/2019,Aspirin,Normal,23
+Raymond Smith Jr.,40,Male,B+,12780,Cancer,4/13/2021,David Johnson,1569,City General Hospital,1001,Medicare,17755.7431,Elective,4/22/2021,Lipitor,Inconclusive,9
+Rebecca Dean,22,Male,A+,12805,Asthma,12/8/2021,Michael Johnson,4611,Northern Health,1004,Aetna,1955.368518,Emergency,1/4/2022,Lipitor,Normal,27
+Rebecca Johnson,29,Male,B-,12831,Arthritis,5/1/2020,David Smith,1628,Lakeview Community Hospital,1005,Blue Cross,27738.37359,Emergency,5/17/2020,Paracetamol,Normal,16
+Rebecca Lopez,34,Female,A+,12835,Asthma,8/20/2020,William Johnson,6543,City General Hospital,1001,Blue Cross,21574.20855,Urgent,9/5/2020,Aspirin,Normal,16
+Rebecca Phillips,59,Male,A-,12853,Asthma,4/21/2021,James Brown,2325,Lakeview Community Hospital,1005,UnitedHealthcare,5439.708722760808,Outpatient,4/21/2021,Lipitor,Abnormal,0
+Rebekah Carter,33,Female,A+,12874,Diabetes,4/26/2022,David Smith,1628,Lakeview Community Hospital,1005,Medicare,28638.45146,Urgent,5/8/2022,Paracetamol,Normal,12
+Renee Larsen,69,Female,B-,12908,Obesity,2/9/2023,Anthony Smith,497,Mercy Medical Center,1002,Cigna,37524.55503,Emergency,3/5/2023,Lipitor,Inconclusive,24
+Rhonda Mcclure,85,Male,O+,12926,Arthritis,12/23/2023,James Brown,2325,Lakeview Community Hospital,1005,Medicare,17031.89369,Emergency,1/4/2024,Penicillin,Normal,12
+Richard Gallegos,31,Male,AB+,12971,Obesity,4/17/2023,Michael Smith,4693,Northern Health,1004,Aetna,3454.510565505572,Outpatient,4/17/2023,Penicillin,Abnormal,0
+Richard Smith,78,Male,AB-,13029,Asthma,3/20/2022,Jennifer Johnson,2715,Westside Clinic,1003,Blue Cross,8154.156415,Elective,3/23/2022,Lipitor,Abnormal,3
+Rickey Parker,75,Male,A-,13052,Diabetes,1/3/2023,Anthony Smith,497,Mercy Medical Center,1002,Cigna,36514.94447,Urgent,1/15/2023,Aspirin,Abnormal,12
+Robert Brooks,67,Male,A-,13084,Arthritis,1/27/2023,John Jones,3023,Northern Health,1004,Aetna,22740.13028,Emergency,2/10/2023,Lipitor,Normal,14
+Robert Moran,59,Female,AB-,13216,Cancer,4/14/2021,David Smith,1628,Lakeview Community Hospital,1005,Medicare,10429.6818,Urgent,4/28/2021,Paracetamol,Inconclusive,14
+Robert Myers,21,Female,B-,13219,Obesity,11/8/2019,Jessica Smith,2900,Northern Health,1004,Blue Cross,44750.66839,Elective,11/26/2019,Penicillin,Abnormal,18
+Robert Payne,29,Female,O-,13231,Diabetes,6/13/2019,David Williams,1655,Lakeview Community Hospital,1005,Cigna,3231.889065,Emergency,6/30/2019,Paracetamol,Inconclusive,17
+Robert Smith,28,Male,B-,13272,Cancer,2/6/2022,Michael Smith,4693,Northern Health,1004,Aetna,24436.97319,Emergency,2/12/2022,Aspirin,Normal,6
+Roberto James,57,Female,A-,13325,Arthritis,7/11/2023,Jessica Johnson,2864,Westside Clinic,1003,Cigna,38482.88423,Elective,8/6/2023,Ibuprofen,Inconclusive,26
+Ronald Padilla,53,Female,B-,13432,Obesity,2/10/2022,Robert Johnson,5378,Westside Clinic,1003,Blue Cross,29608.0362,Urgent,3/2/2022,Paracetamol,Normal,20
+Russell Figueroa,19,Male,A-,13486,Diabetes,9/27/2023,John Johnson,3022,Lakeview Community Hospital,1005,UnitedHealthcare,2431.6451382401806,Outpatient,9/27/2023,Paracetamol,Normal,0
+Ryan Burns,84,Female,AB+,13518,Asthma,1/17/2023,William Johnson,6543,City General Hospital,1001,Blue Cross,9581.158215,Urgent,2/3/2023,Paracetamol,Abnormal,17
+Ryan Hart,78,Male,A-,13546,Asthma,8/31/2019,David Smith,1628,Lakeview Community Hospital,1005,UnitedHealthcare,22613.73021,Emergency,9/10/2019,Ibuprofen,Normal,10
+Ryan Holmes,50,Male,A-,13550,Diabetes,3/31/2022,Matthew Smith,4372,Northern Health,1004,UnitedHealthcare,4558.075946642481,Outpatient,3/31/2022,Ibuprofen,Inconclusive,0
+Ryan Kelley,63,Male,AB+,13564,Obesity,9/18/2020,Lisa Smith,4064,City General Hospital,1001,Medicare,29145.40707,Emergency,10/10/2020,Penicillin,Inconclusive,22
+Ryan Turner,40,Male,O-,13592,Asthma,2/14/2022,David Williams,1655,Lakeview Community Hospital,1005,Aetna,1894.2516095119,Outpatient,2/14/2022,Penicillin,Inconclusive,0
+Sabrina Mccarthy,29,Male,O+,13607,Asthma,8/5/2021,Christopher Brown,1133,Westside Clinic,1003,Blue Cross,30880.95853,Urgent,8/21/2021,Lipitor,Inconclusive,16
+Samantha Campbell,57,Male,AB+,13630,Hypertension,12/7/2021,James Johnson,2377,Westside Clinic,1003,Cigna,45864.3779,Emergency,1/3/2022,Ibuprofen,Normal,27
+Samuel Schroeder,24,Male,AB-,13718,Obesity,10/30/2019,David Johnson,1569,City General Hospital,1001,Blue Cross,46019.36139,Elective,11/22/2019,Lipitor,Inconclusive,23
+Sandra Burns,21,Male,A+,13729,Obesity,11/30/2019,Robert Smith,5424,Lakeview Community Hospital,1005,Medicare,23735.86119,Elective,12/6/2019,Penicillin,Inconclusive,6
+Sandra Ewing,71,Female,O-,13733,Diabetes,11/13/2021,Jennifer Hernandez,2707,Northern Health,1004,Medicare,18013.53103,Emergency,12/9/2021,Ibuprofen,Normal,26
+Sandy Clark,49,Female,B-,13762,Asthma,1/23/2024,Christopher Williams,1267,Northern Health,1004,Aetna,24732.25787,Urgent,2/17/2024,Lipitor,Abnormal,25
+Sara Bradford,67,Male,O+,13767,Obesity,7/6/2020,Jennifer Smith,2771,Westside Clinic,1003,UnitedHealthcare,5363.837985964289,Outpatient,7/6/2020,Ibuprofen,Inconclusive,0
+Sara Lewis,75,Female,A+,13782,Diabetes,4/11/2020,Christopher Brown,1133,Westside Clinic,1003,Blue Cross,6201.898753,Urgent,4/15/2020,Paracetamol,Abnormal,4
+Sarah Kelly,80,Male,B-,13865,Obesity,10/1/2022,John Johnson,3022,Lakeview Community Hospital,1005,Aetna,46796.37604,Emergency,10/18/2022,Aspirin,Abnormal,17
+Sarah Myers,77,Male,A-,13893,Cancer,1/10/2020,Elizabeth Smith,1912,Lakeview Community Hospital,1005,Aetna,7620.933886255779,Outpatient,1/10/2020,Penicillin,Normal,0
+Scott Hurst,60,Female,B-,13989,Hypertension,2/25/2021,Robert Johnson,5378,Westside Clinic,1003,Blue Cross,3925.690937,Elective,3/1/2021,Penicillin,Inconclusive,4
+Scott Morris,40,Female,O+,14009,Arthritis,12/6/2021,Michael Brown,4532,Mercy Medical Center,1002,UnitedHealthcare,2073.873719,Emergency,12/25/2021,Lipitor,Inconclusive,19
+Sean Parrish,67,Female,B-,14069,Cancer,9/15/2019,Robert Smith,5424,Lakeview Community Hospital,1005,Blue Cross,952.6426728758356,Outpatient,9/15/2019,Ibuprofen,Inconclusive,0
+Seth Hall,77,Male,A-,14088,Asthma,8/19/2021,Lisa Smith,4064,City General Hospital,1001,Cigna,34968.7091,Emergency,9/10/2021,Aspirin,Abnormal,22
+Shannon Sullivan,37,Female,B-,14158,Arthritis,3/1/2024,Jennifer Smith,2771,Westside Clinic,1003,Blue Cross,5411.13248272897,Outpatient,3/1/2024,Aspirin,Abnormal,0
+Shari Rodriguez,68,Male,O+,14170,Diabetes,12/30/2020,Richard Smith,5283,City General Hospital,1001,Cigna,29486.61013,Elective,1/6/2021,Lipitor,Normal,7
+Shari Wagner,56,Female,A-,14171,Diabetes,2/9/2023,Michael Smith,4693,Northern Health,1004,Blue Cross,30950.10628,Emergency,3/11/2023,Aspirin,Abnormal,30
+Shawn Lindsey,76,Female,A+,14234,Cancer,1/16/2022,William Johnson,6543,City General Hospital,1001,Blue Cross,35173.5885,Urgent,2/12/2022,Ibuprofen,Abnormal,27
+Sheila Santana,67,Male,B-,14266,Arthritis,5/9/2022,Michael Smith,4693,Northern Health,1004,Blue Cross,5778.062603397802,Outpatient,5/9/2022,Ibuprofen,Inconclusive,0
+Sheila Sellers,35,Female,AB+,14267,Hypertension,6/15/2021,James Smith,2436,Lakeview Community Hospital,1005,UnitedHealthcare,5940.820427319726,Outpatient,6/15/2021,Lipitor,Normal,0
+Shelly Gonzalez,74,Male,O+,14298,Obesity,12/7/2020,James Brown,2325,Lakeview Community Hospital,1005,Blue Cross,42934.16584,Urgent,12/21/2020,Lipitor,Inconclusive,14
+Shelly Lynn,80,Female,B+,14302,Arthritis,8/4/2021,Jennifer Smith,2771,Westside Clinic,1003,Cigna,6494.257528338574,Outpatient,8/4/2021,Paracetamol,Normal,0
+Shelly Martin,25,Female,B-,14304,Asthma,10/11/2020,David Williams,1655,Lakeview Community Hospital,1005,Aetna,36511.88237,Elective,10/21/2020,Lipitor,Abnormal,10
+Stacy Franco,23,Female,B-,14398,Hypertension,1/17/2020,Matthew Smith,4372,Northern Health,1004,Cigna,4328.820064605009,Outpatient,1/17/2020,Penicillin,Normal,0
+Stanley Stuart,63,Female,O+,14420,Hypertension,3/3/2024,James Johnson,2377,Westside Clinic,1003,Cigna,1763.1908938308677,Outpatient,3/3/2024,Ibuprofen,Normal,0
+Stephanie Johnson,42,Male,A+,14477,Diabetes,1/16/2023,Jennifer Johnson,2715,Westside Clinic,1003,Aetna,180.95261436291304,Outpatient,1/16/2023,Lipitor,Normal,0
+Stephen Davis,68,Female,B+,14536,Cancer,8/30/2022,David Jones,1570,Mercy Medical Center,1002,UnitedHealthcare,15094.96845,Elective,9/29/2022,Lipitor,Normal,30
+Steven Dixon,84,Female,A+,14619,Cancer,3/23/2021,Richard Smith,5283,City General Hospital,1001,Cigna,31563.30174,Elective,3/31/2021,Penicillin,Normal,8
+Steven Turner,49,Male,O+,14702,Diabetes,11/23/2023,Michael Brown,4532,Mercy Medical Center,1002,Blue Cross,9270.671585,Emergency,12/17/2023,Penicillin,Abnormal,24
+Susan Rodriguez,22,Female,O+,14775,Arthritis,4/23/2020,Robert Smith,5424,Lakeview Community Hospital,1005,Medicare,31018.79576,Elective,4/29/2020,Aspirin,Normal,6
+Susan Wilkinson,71,Male,B-,14789,Obesity,8/6/2019,William Miller,6554,Westside Clinic,1003,Medicare,46793.50831,Urgent,8/14/2019,Paracetamol,Abnormal,8
+Suzanne Brown,28,Female,A+,14796,Obesity,6/24/2019,Michael Brown,4532,Mercy Medical Center,1002,UnitedHealthcare,41136.17432,Elective,7/10/2019,Aspirin,Abnormal,16
+Sydney Patton,39,Female,O-,14815,Hypertension,6/13/2019,Matthew Smith,4372,Northern Health,1004,Blue Cross,697.0838541951911,Outpatient,6/13/2019,Penicillin,Normal,0
+Tamara Smith,49,Male,A-,14836,Obesity,3/6/2023,David Jones,1570,Mercy Medical Center,1002,Aetna,1700.1425144292216,Outpatient,3/6/2023,Ibuprofen,Inconclusive,0
+Tammy Owens,43,Female,A-,14889,Cancer,12/28/2019,Anthony Smith,497,Mercy Medical Center,1002,UnitedHealthcare,25090.27005,Emergency,1/20/2020,Penicillin,Normal,23
+Tammy Sanders,44,Male,B-,14895,Obesity,9/1/2019,Christopher Smith,1247,Northern Health,1004,Blue Cross,1502.5803671599613,Outpatient,9/1/2019,Paracetamol,Abnormal,0
+Tanner Villa,67,Female,AB+,14909,Diabetes,11/8/2020,Eric Johnson,1983,Lakeview Community Hospital,1005,Blue Cross,3561.794797432055,Outpatient,11/8/2020,Lipitor,Normal,0
+Taylor Ruiz,37,Male,O+,14994,Asthma,10/7/2020,Jennifer Jones,2717,Northern Health,1004,Medicare,3233.940716,Elective,10/16/2020,Ibuprofen,Normal,9
+Terri Blackwell,62,Female,B-,15040,Hypertension,6/24/2021,Michael Williams,4721,Westside Clinic,1003,UnitedHealthcare,14332.2545,Urgent,7/4/2021,Penicillin,Normal,10
+Theresa Farrell,22,Male,A-,15097,Obesity,8/24/2023,James Johnson,2377,Westside Clinic,1003,Aetna,40363.66017,Emergency,9/17/2023,Penicillin,Normal,24
+Theresa Solomon,19,Male,O-,15112,Obesity,5/10/2022,David Smith,1628,Lakeview Community Hospital,1005,Cigna,39089.93681,Urgent,5/28/2022,Aspirin,Inconclusive,18
+Thomas Blankenship,42,Female,B+,15128,Asthma,1/14/2023,William Miller,6554,Westside Clinic,1003,Blue Cross,24503.27336,Urgent,1/25/2023,Paracetamol,Normal,11
+Thomas Bonilla,63,Male,A+,15129,Obesity,12/24/2019,John Smith,3076,Westside Clinic,1003,Medicare,17701.87282,Emergency,1/20/2020,Ibuprofen,Abnormal,27
+Thomas Lopez,54,Male,O-,15190,Asthma,4/15/2022,Matthew Smith,4372,Northern Health,1004,Blue Cross,4003.1649323479287,Outpatient,4/15/2022,Aspirin,Normal,0
+Thomas Martinez,54,Male,O-,15192,Obesity,9/19/2021,Robert Smith,5424,Lakeview Community Hospital,1005,Cigna,40124.45379,Emergency,10/4/2021,Paracetamol,Inconclusive,15
+Thomas Sanchez,25,Female,AB+,15212,Asthma,6/30/2020,Mary Smith,4288,Westside Clinic,1003,Medicare,29442.36823,Elective,7/9/2020,Ibuprofen,Normal,9
+Thomas Stokes,54,Male,AB+,15221,Cancer,4/28/2022,Michael Davis,4553,Lakeview Community Hospital,1005,Aetna,8289.884686,Emergency,5/16/2022,Paracetamol,Inconclusive,18
+Thomas Welch,37,Male,AB+,15234,Asthma,6/13/2019,William Miller,6554,Westside Clinic,1003,Blue Cross,33726.15214,Emergency,6/17/2019,Paracetamol,Normal,4
+Tiffany Goodwin,56,Female,B+,15257,Diabetes,8/9/2021,David Smith,1628,Lakeview Community Hospital,1005,UnitedHealthcare,41975.30355,Emergency,9/7/2021,Penicillin,Inconclusive,29
+Timothy Garrett,84,Male,AB+,15333,Arthritis,5/12/2022,Eric Johnson,1983,Lakeview Community Hospital,1005,Medicare,47811.35887,Elective,5/16/2022,Ibuprofen,Normal,4
+Timothy Parsons,23,Male,B+,15360,Obesity,7/3/2019,John Smith,3076,Westside Clinic,1003,Blue Cross,13816.21297,Urgent,7/29/2019,Lipitor,Inconclusive,26
+Timothy Pugh,18,Female,O+,15363,Obesity,7/26/2020,Andrew Williams,366,Mercy Medical Center,1002,Cigna,18923.7138,Elective,8/22/2020,Ibuprofen,Inconclusive,27
+Timothy Young,79,Female,A+,15383,Hypertension,4/6/2021,Michael Brown,4532,Mercy Medical Center,1002,Aetna,17920.34736,Emergency,4/25/2021,Ibuprofen,Inconclusive,19
+Tina White,20,Female,B-,15418,Obesity,11/18/2019,Andrew Williams,366,Mercy Medical Center,1002,Medicare,695.003995188474,Outpatient,11/18/2019,Aspirin,Inconclusive,0
+Toni Boyd,45,Female,B+,15469,Cancer,10/21/2019,Michael Smith,4693,Northern Health,1004,UnitedHealthcare,35933.46371,Emergency,11/4/2019,Aspirin,Abnormal,14
+Tonya Jackson,74,Female,AB+,15504,Asthma,2/27/2024,Michael Williams,4721,Westside Clinic,1003,UnitedHealthcare,3177.707646606413,Outpatient,2/27/2024,Paracetamol,Abnormal,0
+Tracy Berger,53,Female,A-,15537,Obesity,11/27/2023,Jennifer Hernandez,2707,Northern Health,1004,Cigna,38168.32173,Urgent,12/14/2023,Lipitor,Inconclusive,17
+Travis Bentley,18,Male,O-,15578,Arthritis,2/10/2024,Jennifer Johnson,2715,Westside Clinic,1003,Medicare,36486.24769,Emergency,2/24/2024,Paracetamol,Normal,14
+Travis Duncan,85,Female,O-,15584,Cancer,11/23/2023,Robert Smith,5424,Lakeview Community Hospital,1005,UnitedHealthcare,39578.25555,Emergency,12/2/2023,Penicillin,Inconclusive,9
+Travis Garrett,30,Male,AB-,15587,Hypertension,3/22/2023,David Johnson,1569,City General Hospital,1001,Cigna,29578.21113,Urgent,3/23/2023,Aspirin,Abnormal,1
+Troy Harding,46,Female,B-,15633,Asthma,5/2/2021,Mary Smith,4288,Westside Clinic,1003,UnitedHealthcare,31483.98939,Urgent,5/27/2021,Penicillin,Inconclusive,25
+Troy Villarreal,68,Male,A-,15643,Asthma,12/16/2021,John Johnson,3022,Lakeview Community Hospital,1005,Cigna,16417.18417,Elective,1/10/2022,Aspirin,Abnormal,25
+Tyler Powell,37,Female,AB-,15677,Arthritis,2/6/2024,John Jones,3023,Northern Health,1004,Aetna,9121.16929,Emergency,2/16/2024,Lipitor,Normal,10
+Valerie Ross,71,Male,AB+,15732,Arthritis,4/17/2022,James Smith,2436,Lakeview Community Hospital,1005,Blue Cross,427.95102567219607,Outpatient,4/17/2022,Ibuprofen,Inconclusive,0
+Vanessa Hughes,26,Female,B+,15757,Arthritis,11/11/2023,James Johnson,2377,Westside Clinic,1003,UnitedHealthcare,10487.04398,Emergency,11/24/2023,Paracetamol,Abnormal,13
+Vanessa Pittman,34,Female,AB-,15765,Asthma,12/22/2023,Anthony Smith,497,Mercy Medical Center,1002,Medicare,13136.39252,Emergency,1/11/2024,Penicillin,Inconclusive,20
+Veronica Faulkner,62,Male,O+,15778,Arthritis,1/18/2024,David Johnson,1569,City General Hospital,1001,UnitedHealthcare,39717.55224,Elective,1/25/2024,Aspirin,Inconclusive,7
+Victor Byrd,68,Female,AB+,15806,Hypertension,1/27/2021,Richard Smith,5283,City General Hospital,1001,Medicare,2136.795631391129,Outpatient,1/27/2021,Paracetamol,Inconclusive,0
+Victoria Stevens,79,Female,AB+,15872,Asthma,9/22/2022,Daniel Smith,1447,Mercy Medical Center,1002,Blue Cross,5253.510614,Urgent,10/21/2022,Aspirin,Inconclusive,29
+Virginia Bailey,32,Female,A-,15897,Asthma,7/7/2021,Michael Smith,4693,Northern Health,1004,Blue Cross,806.4360182427279,Outpatient,7/7/2021,Paracetamol,Abnormal,0
+Wendy Day,80,Female,AB-,15951,Cancer,1/25/2022,James Brown,2325,Lakeview Community Hospital,1005,Blue Cross,31095.4289,Urgent,2/21/2022,Paracetamol,Normal,27
+William Cunningham,26,Male,A-,16022,Hypertension,11/10/2020,William Johnson,6543,City General Hospital,1001,Medicare,5823.086817860121,Outpatient,11/10/2020,Lipitor,Inconclusive,0
+William Davies,73,Male,A+,16025,Obesity,3/26/2021,Anthony Smith,497,Mercy Medical Center,1002,Medicare,43050.83138,Urgent,4/20/2021,Penicillin,Abnormal,25
+William Gonzalez,50,Male,A+,16047,Asthma,8/24/2020,John Jones,3023,Northern Health,1004,UnitedHealthcare,48348.04075,Elective,8/28/2020,Paracetamol,Abnormal,4
+William Hobbs,57,Female,O-,16058,Asthma,6/8/2023,John Jones,3023,Northern Health,1004,Cigna,5838.945761747419,Outpatient,6/8/2023,Ibuprofen,Inconclusive,0
+William Willis,38,Female,A-,16152,Diabetes,2/22/2024,Robert Johnson,5378,Westside Clinic,1003,Medicare,4351.183249174472,Outpatient,2/22/2024,Lipitor,Abnormal,0
+William Wilson,82,Male,O+,16154,Asthma,6/26/2023,Robert Smith,5424,Lakeview Community Hospital,1005,UnitedHealthcare,43797.34806,Emergency,7/15/2023,Penicillin,Normal,19
+William Wood,32,Female,B-,16157,Arthritis,3/30/2021,Anthony Smith,497,Mercy Medical Center,1002,Cigna,33422.9608,Emergency,4/4/2021,Aspirin,Abnormal,5
+Willie Wagner,28,Female,A+,16165,Cancer,11/18/2023,Christopher Smith,1247,Northern Health,1004,Blue Cross,5751.276505175071,Outpatient,11/18/2023,Lipitor,Inconclusive,0
+Xavier Stuart,39,Male,B+,16176,Hypertension,1/22/2022,Robert Smith,5424,Lakeview Community Hospital,1005,UnitedHealthcare,1810.5304989273063,Outpatient,1/22/2022,Aspirin,Inconclusive,0
+Yvonne Riley,80,Male,A-,16209,Diabetes,8/9/2019,Lisa Smith,4064,City General Hospital,1001,Aetna,48152.94405,Emergency,8/19/2019,Paracetamol,Inconclusive,10
+Zachary Hernandez,55,Male,B+,16229,Cancer,7/16/2021,David Williams,1655,Lakeview Community Hospital,1005,Cigna,8228.325095844642,Outpatient,7/16/2021,Lipitor,Normal,0
+Zachary Medina,43,Female,A-,16236,Obesity,7/31/2019,David Smith,1628,Lakeview Community Hospital,1005,UnitedHealthcare,16467.55278,Urgent,8/6/2019,Aspirin,Abnormal,6
