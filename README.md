@@ -11,3 +11,9 @@
     * Niharika Misal
     * Timothy Wong
     * Khushleen Kaur
+
+### Data Cleaning
+* Cleaned raw treats.csv dataset in excel and pushed to treats_v2.csv
+* Filtered doctors (filtered_doctors.csv), hospital (filtered_hospitals.csv), and patients (filtered_patients.csv) in filtering_datasets.ipynb to only contain records present in treats.csv
+* Added data with manual hospital allocation in hospitals_v2.csv and pushed to treats_v3.csv
+* Added additional relationships in treats_augmentation.ipynb, and pushed to treats_v5.csv
